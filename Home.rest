@@ -5,7 +5,7 @@ Minecraft Overviewer
 Ideas for Improving Cache
 ====================
 
-To improve chunk rendering for maps that already have most of the chunks rendered, I've just implemented a change (5726f7e23e4d55428cf753f1899a418d07f8dfc7) that checks the modified time of an image if one exits. If the modified time of the image is later than the chunk file itself, the routine is short circuited and returns early.
+To improve chunk rendering for maps that already have most of the chunks rendered, I've just implemented a change ([[5726f7|http://github.com/brownan/Minecraft-Overviewer/commit/55d596fc266ff56f3caf72106697d80e5b9d3a54]]) that checks the modified time of an image if one exits. If the modified time of the image is later than the chunk file itself, the routine is short circuited and returns early.
 
 If the mtime fails, it goes on to check the hash of the block array, which involves reading in and parsing the chunk, and hashing 32768 bytes of data. If an image with that hash exists, then it's again short circuited and returns early.
 
