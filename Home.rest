@@ -12,3 +12,8 @@ If the mtime check indicates the chunk was more recently modified than the exist
 If both of those checks fail, it goes on to render the image and save it.
 
 Still, for a map with tens of thousands of chunks, this can still take a while. If anyone has any ideas for improving this further, let me know. Edit this wiki, add an issue, or send me an email.
+
+**update**
+Welp, I figured it out. A while back I ran into an issue where, if the process was interrupted somehow (by ctrl-c or such), and an image got half-way through being written out, it would leave a corrupted image lying around. This image would cause the program to crash next time as it tried to load it in. So I put in an extra routine to the chunk generation. If a chunk image already exists, before writing it off as successful, it would open the image and parse it. If it failed, the image would be deleted and regenerated.
+
+This apparently takes most of the time, 10000 chunks without verifying the images takes 2 seconds! Down from 1m 12s!  I'm going to turn of verification for now, this will REALLY help rendering a new world. I can find a different solution for the corrupt image problem.
