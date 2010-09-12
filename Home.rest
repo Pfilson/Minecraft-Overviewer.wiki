@@ -2,8 +2,9 @@
 Minecraft Overviewer
 ================
 
-Ideas for Improving Cache
-====================
+Ideas for Improving Subsequent rendering time
+==================================
+Generating all the tiles takes time. But what I'd really like is for updating an existing set of tiles where a small percentage have changed to be really quick.
 
 To improve chunk rendering for maps that already have most of the chunks rendered, I've just implemented a change ([[5726f7|http://github.com/brownan/Minecraft-Overviewer/commit/5726f7e23e4d55428cf753f1899a418d07f8dfc7]]) that checks the modified time of an image if one exits. If the modified time of the image is later than the chunk file itself, the routine is short circuited and returns early. Disappointingly, this doesn't seem to help as much as I thought it would. Despite no longer reading in the chunk files themselves, the time to scan through 10,000 unchanged chunks went from 1m 21s to 1m 12s with this change.
 
