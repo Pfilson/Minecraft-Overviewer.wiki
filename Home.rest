@@ -2,19 +2,16 @@
 Minecraft Overviewer
 ================
 
-Ideas for Improving Subsequent rendering time
-==================================
-Generating all the tiles takes time. But what I'd really like is for updating an existing set of tiles where a small percentage have changed to be really quick.
+Roadmap
+=======
+Here's the features I currently plan to implement in rough order
 
-To improve chunk rendering for maps that already have most of the chunks rendered, I've just implemented a change ([[5726f7|http://github.com/brownan/Minecraft-Overviewer/commit/5726f7e23e4d55428cf753f1899a418d07f8dfc7]]) that checks the modified time of an image if one exits. If the modified time of the image is later than the chunk file itself, the routine is short circuited and returns early. Disappointingly, this doesn't seem to help as much as I thought it would. Despite no longer reading in the chunk files themselves, the time to scan through 10,000 unchanged chunks went from 1m 21s to 1m 12s with this change.
+* Re-organize the code and make the tile generation iterative. This will allow for easier parallelization and progress reports.
+* Make an absolute anchor for the world, (see issue 34) so that expanding maps won't re-generate all tiles
+* Fix some of the blocks that render funny or don't render at all
+* Add lighting
+* Fix water transparency
+* Make a cave mode
+* Make some kind of mineral overlay
 
-If the mtime check indicates the chunk was more recently modified than the existing image, it goes on to check the hash of the block array, which involves reading in and parsing the chunk, and hashing 32768 bytes of data. If an image with that hash exists, then it's again short circuited and returns early. This has been in the code for a while.
-
-If both of those checks fail, it goes on to render the image and save it.
-
-Still, for a map with tens of thousands of chunks, this can still take a while. If anyone has any ideas for improving this further, let me know. Edit this wiki, add an issue, or send me an email.
-
-**update**
-Welp, I figured it out. A while back I ran into an issue where, if the process was interrupted somehow (by ctrl-c or such), and an image got half-way through being written out, it would leave a corrupted image lying around. This image would cause the program to crash next time as it tried to load it in. So I put in an extra routine to the chunk generation. If a chunk image already exists, before writing it off as successful, it would open the image and parse it. If it failed, the image would be deleted and regenerated.
-
-This apparently takes most of the time, 10000 chunks without verifying the images takes 2 seconds! Down from 1m 12s!  I'm going to turn of verification for now, this will REALLY help rendering a new world. I can find a different solution for the corrupt image problem.
+This list subject to change at any time =)
