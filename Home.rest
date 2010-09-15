@@ -7,7 +7,7 @@ Roadmap
 Here's the features I currently plan to implement in rough order
 
 * Re-organize the code and make the tile generation iterative. This will allow for easier parallelization and progress reports.
-* Make an absolute anchor for the world, (see issue 34) so that expanding maps won't re-generate all tiles
+* Make an absolute anchor for the world, (see issue 34) so that expanding maps won't re-generate all tiles (unless another zoom level is needed)
 * Fix some of the blocks that render funny or don't render at all
 * Add lighting
 * Fix water transparency
