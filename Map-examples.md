@@ -8,4 +8,4 @@ Another example map: [[http://waysaboutstuff.com/map/]]  ~40900 chunks (~177MB) 
 
 [[http://novylen.net/~minecraft/]] - about 850,000 chunks at the time of writing, took two days to render the chunks and another two days to render the tiles (the first time).  Incremental updates daily take about an hour.  --rbos
 
-[[http://qt3minecraft.project357.com/map/]] Quarter To Three's map. The thread is here: [[http://www.quartertothree.com/game-talk/showthread.php?s=75894a8176dde419cfee875ebd627a8f&t=60679]].
+[[http://qt3minecraft.project357.com/map/]] Quarter To Three's map. The thread is here: [[http://www.quartertothree.com/game-talk/showthread.php?t=60679]].
