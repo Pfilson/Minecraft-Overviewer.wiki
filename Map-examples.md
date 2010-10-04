@@ -11,3 +11,5 @@ Another example map: [[http://waysaboutstuff.com/map/]]  ~40900 chunks (~177MB) 
 [[http://qt3minecraft.project357.com/map/]] Quarter To Three's map. The thread is here: [[http://www.quartertothree.com/game-talk/showthread.php?t=60679]].
 
 [[http://mortalpowers.com/minemap/]] Small 3 person server map. ~5000 chunks ~95MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
+
+[[Langfordia|http://langfordia.org/maps/overview/]] Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  Other maps at [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
