@@ -1,7 +1,5 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world!
 
-
-
 Map from a semi-private SMP server: [[http://smp.em32.net/map/]]  World is approx 41000 chunks (about 160M compressed).  There are about 17000 rendered tiles (totaling 5gigs!)
 
 Another example map: [[http://waysaboutstuff.com/map/]]  ~40900 chunks (~177MB) and ~16000 tiles. I think the first full render took 2-3 hours.
@@ -15,3 +13,6 @@ Another example map: [[http://waysaboutstuff.com/map/]]  ~40900 chunks (~177MB) 
 [[Langfordia|http://langfordia.org/maps/overview/]] Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
 
 [[http://maps.mcau.org]] About ~300,000 chunks, with some added features. 
+
+[[http://www.gamercide.org]] Map.  700mb worth of image files for map.  I've setup an automatic script for windows that backs up the world and runs overviewer. It also uploads the overviewer files to a remote ftp for web access automatically.  Script can be found on gamercide forums.  Map here:
+[[http://minecraft.dateranoth.com]]
