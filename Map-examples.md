@@ -4,7 +4,7 @@ Map from a semi-private SMP server: [[http://smp.em32.net/map/]]  World is appro
 
 Another example map: [[http://waysaboutstuff.com/map/]]  ~40900 chunks (~177MB) and ~16000 tiles. I think the first full render took 2-3 hours.
 
-[[http://novylen.net/~minecraft/]] - about 850,000 chunks at the time of writing, took two days to render the chunks and another two days to render the tiles (the first time).  Incremental updates daily take about an hour.  --rbos
+[[http://novylen.net/~minecraft/]] - about 250,000 chunks at the time of writing, took two days to render the chunks and another two days to render the tiles (the first time).  Incremental updates daily take about an hour.  --rbos
 
 [[http://qt3minecraft.project357.com/map/]] Quarter To Three's map. The thread is here: [[http://www.quartertothree.com/game-talk/showthread.php?t=60679]].
 
