@@ -2,6 +2,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 Map from a semi-private SMP server: [[http://smp.em32.net/map/]]  World is approx 41000 chunks (about 160M compressed).  There are about 17000 rendered tiles (totaling 5gigs!)
 
+Great example map: [[http://server.minecraft.name/map/]] ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
+
 Another example map: [[http://waysaboutstuff.com/map/]]  ~130K chunks (~562MB). Full render takes ~8h on a quad core, incremental updates take ~30 minutes.
 
 [[http://novylen.net/~minecraft/]] - about 250,000 chunks at the time of writing, took two days to render the chunks and another two days to render the tiles (the first time).  Incremental updates daily take about an hour.  --rbos
