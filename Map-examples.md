@@ -6,7 +6,7 @@ Great example map: [[http://server.minecraft.name/map/]] ~45000 chunks (~600MB).
 
 Another example map: [[http://waysaboutstuff.com/map/]]  ~130K chunks (~562MB). Full render takes ~8h on a quad core, incremental updates take ~30 minutes.
 
-[[http://novylen.net/~minecraft/]] - about 250,000 chunks at the time of writing, took two days to render the chunks and another two days to render the tiles (the first time).  Incremental updates daily take about an hour.  --rbos
+[[http://minecraft.novylen.net/map]] - about 250,000 chunks at the time of writing, took two days to render the chunks and another two days to render the tiles (the first time).  Incremental updates daily take about an hour.  --rbos
 
 [[http://qt3minecraft.project357.com/map/]] Quarter To Three's map. The thread is here: [[http://www.quartertothree.com/game-talk/showthread.php?t=60679]].
 
