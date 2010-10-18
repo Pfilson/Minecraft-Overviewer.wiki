@@ -1,6 +1,6 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world!
 
-Map from a semi-private SMP server: [[http://smp.em32.net/map/]]  World is approx 41000 chunks (about 160M compressed).  There are about 17000 rendered tiles (totaling 5gigs!)
+Map from a semi-private SMP server: [[http://map.smp.em32.net/map/index.html]]  World is approx 84000 chunks.  There are about 36000 rendered tiles (totaling about 3gigs).  Cloudfront hosted
 
 Great example map: [[http://server.minecraft.name/map/]] ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
 
