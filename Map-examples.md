@@ -1,20 +1,12 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world!
 
-Map from a semi-private SMP server: [[http://map.smp.em32.net/map/index.html]]  World is approx 84000 chunks.  There are about 36000 rendered tiles (totaling about 3gigs).  Cloudfront hosted
-
-Great example map: [[http://server.minecraft.name/map/]] ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
-
-Another example map: [[http://waysaboutstuff.com/map/]]  ~130K chunks (~562MB). Full render takes ~8h on a quad core, incremental updates take ~30 minutes.
-
-[[http://minecraft.novylen.net/map]] - about 250,000 chunks at the time of writing, took two days to render the chunks and another two days to render the tiles (the first time).  Incremental updates daily take about an hour.  --rbos
-
-[[http://qt3minecraft.project357.com/map/]] Quarter To Three's map. The thread is here: [[http://www.quartertothree.com/game-talk/showthread.php?t=60679]].
-
-[[http://mortalpowers.com/minemap7/]] Small 5 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
-
-[[Langfordia|http://langfordia.org/maps/overview/]] Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
-
-[[http://maps.mcau.org]] About ~300,000 chunks, with some added features. 
-
-[[http://www.gamercide.org]] Map.  700mb worth of image files for map.  I've setup an automatic script for windows that backs up the world and runs overviewer. It also uploads the overviewer files to a remote ftp for web access automatically.  Script can be found on gamercide forums.  Map here:
-[[http://minecraft.dateranoth.com]]
+* Map from a semi-private SMP server: [[http://map.smp.em32.net/map/index.html]]  World is approx 84000 chunks.  There are about 36000 rendered tiles (totaling about 3gigs).  Cloudfront hosted
+* Great example map: [[http://server.minecraft.name/map/]] ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
+* Another example map: [[http://waysaboutstuff.com/map/]]  ~130K chunks (~562MB). Full render takes ~8h on a quad core, incremental updates take ~30 minutes.
+* [[http://minecraft.novylen.net/map]] - about 250,000 chunks at the time of writing, took two days to render the chunks and another two days to render the tiles (the first time).  Incremental updates daily take about an hour.  --rbos
+* Quarter To Three's map [[(day version)|http://qt3minecraft.project357.com/map/]] [[(night version)|http://qt3minecraft.project357.com/map-night/]]. The forum thread is [[here.|http://www.quartertothree.com/game-talk/showthread.php?t=60679]]
+* [[http://mortalpowers.com/minemap7/]] Small 5 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
+* [[Langfordia|http://langfordia.org/maps/overview/]] Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
+* [[http://maps.mcau.org]] About ~300,000 chunks, with some added features. 
+* [[http://www.gamercide.org]] Map.  700mb worth of image files for map.  I've setup an automatic script for windows that backs up the world and runs overviewer. It also uploads the overviewer files to a remote ftp for web access automatically.  Script can be found on gamercide forums.  Map here:
+* [[http://minecraft.dateranoth.com]]
