@@ -10,3 +10,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://maps.mcau.org]] About ~300,000 chunks, with some added features. 
 * [[http://www.gamercide.org]] Map.  700mb worth of image files for map.  I've setup an automatic script for windows that backs up the world and runs overviewer. It also uploads the overviewer files to a remote ftp for web access automatically.  Script can be found on gamercide forums.  Map here:
 * [[http://minecraft.dateranoth.com]]
+* [[http://mc.quake3world.com/mcmap/]] Map with MapMarkers plug-in showing current players.
