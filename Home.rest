@@ -4,15 +4,11 @@ Minecraft Overviewer Wiki
 
 [[Map Examples]] - Post links to your rendered maps here!
 
+News
+====
+* Oct 31 2010
+  Sorry I haven't been working on this much. This semester got really busy for me.
 
-Roadmap
-=======
-Here's the features I currently plan to implement in rough order
-
-* Improve efficiency
-* Add lighting
-* Fix water transparency
-* Make a cave mode
-* Make some kind of mineral overlay
-
-This list subject to change at any time =)
+Frequently Asked Questions
+=====================
+I'll be putting some here soon
