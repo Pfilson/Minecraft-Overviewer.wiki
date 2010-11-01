@@ -12,4 +12,4 @@ News
 
 Frequently Asked Questions
 =====================
-I'll be putting some here soon
+* **When fully zoomed out the full map doesn't display!** Are you using the `-z` option on your commandline? If so, try removing it, or increasing the value you set it to.
