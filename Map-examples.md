@@ -7,7 +7,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * Quarter To Three's map [[(day version)|http://qt3minecraft.project357.com/map/]] [[(night version)|http://qt3minecraft.project357.com/map-night/]]. The forum thread is [[here.|http://www.quartertothree.com/game-talk/showthread.php?t=60679]]
 * [[http://mortalpowers.com/minemap7/]] Small 5 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
 * [[Langfordia|http://langfordia.org/maps/overview/]] Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
-* [[http://maps.mcau.org]] About ~300,000 chunks, with some added features. 
+* [[http://maps.mcau.org]] About ~400,000 chunks, with some added features. 
+* [[http://boo.mcau.org]] Small map from Halloween update, but running some extra features
 * [[http://www.gamercide.org]] Map.  700mb worth of image files for map.  I've setup an automatic script for windows that backs up the world and runs overviewer. It also uploads the overviewer files to a remote ftp for web access automatically.  Script can be found on gamercide forums.  Map here:
 * [[http://minecraft.gamercide.org]]
 * [[http://mc.quake3world.com/mcmap/]] Map with MapMarkers plug-in showing current players. Hosted on linode 1024 plan.  Initial render took about 3 hours; updates take anywhere from 3-25 minutes, depending on player activity.
