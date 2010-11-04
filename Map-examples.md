@@ -12,3 +12,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://www.gamercide.org]] Map.  700mb worth of image files for map.  I've setup an automatic script for windows that backs up the world and runs overviewer. It also uploads the overviewer files to a remote ftp for web access automatically.  Script can be found on gamercide forums.  Map here:
 * [[http://minecraft.gamercide.org]]
 * [[http://mc.quake3world.com/mcmap/]] Map with MapMarkers plug-in showing current players. Hosted on linode 1024 plan.  Initial render took about 3 hours; updates take anywhere from 3-25 minutes, depending on player activity.
+* [[http://saturnvalley.org]] Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
