@@ -1,5 +1,6 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world!
 
+* Map for a private SMP Server: [[http://mc.162nd.com/images/mcworld/index.html]] World is 55000 chunks, 10048576 rendered tiles. Private Dedicated server hosted.
 * Map from a semi-private SMP server: [[http://map.smp.em32.net/map/index.html]]  World is approx 84000 chunks.  There are about 36000 rendered tiles (totaling about 3gigs).  Cloudfront hosted
 * Great example map: [[http://server.minecraft.name/map/]] ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
 * Another example map, day: [[http://waysaboutstuff.com/map/day/]] night: [[http://waysaboutstuff.com/map/night/]] ~285K chunks (~1.2GB). Full render takes a few days on 2x3.6GHz dual-core procs, incremental updates take a couple hours. Full map data (cache + tiles) for both uses ~50GB.
