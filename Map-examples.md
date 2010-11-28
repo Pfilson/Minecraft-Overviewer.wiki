@@ -7,7 +7,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[AncientCraft|http://ancientcraft.net/#map]] ~15000 chunks, using a customized version of the Doku+Johnsmith Texture Pack. The resulting map takes ~500MB of space.
 * [[http://minecraft.novylen.net/map]] - about 250,000 chunks at the time of writing, took two days to render the chunks and another two days to render the tiles (the first time).  Incremental updates daily take about an hour.  --rbos
 * Quarter To Three's map [[(day version)|http://qt3minecraft.project357.com/map/]] [[(night version)|http://qt3minecraft.project357.com/map-night/]]. The forum thread is [[here.|http://www.quartertothree.com/game-talk/showthread.php?t=60679]]
-* [[http://mortalpowers.com/minemap7/]] Small 5 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
+* [[http://mortalpowers.com/minemapi/]] Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
 * [[Langfordia|http://langfordia.org/maps/overview/]] Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
 * [[http://maps.mcau.org]] A number of renders of various worlds, using different code-bases.
 * [[http://www.gamercide.org]] Map.  700mb worth of image files for map.  I've setup an automatic script for windows that backs up the world and runs overviewer. It also uploads the overviewer files to a remote ftp for web access automatically.  Script can be found on gamercide forums.  Map here:
