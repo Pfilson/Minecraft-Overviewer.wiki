@@ -6,6 +6,11 @@ Minecraft Overviewer Wiki
 
 News
 ====
+* Dec 14 2010
+
+  Version 0.0.5 is released, and a Windows binary had been uploaded. Thanks to all the contributors that have picked up the slack in my absence!
+  -brownan
+
 * Oct 31 2010
 
   Sorry I haven't been working on this much. This semester got really busy for me. -Andrew
