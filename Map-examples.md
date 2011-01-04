@@ -1,7 +1,6 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world!
 
----50,000+ Chunks [[http://ausimus.net/minecraft/tiles/index.html]] Intel Xeon x3440 8 gb Ram 100 Mb/s Ausimus.net Server 216.245.222.211:25565--- 
-
+*50,000+ Chunks [[http://ausimus.net/minecraft/tiles/index.html]] Intel Xeon x3440 8 gb Ram 100 Mb/s Ausimus.net Server 216.245.222.211:25565
 * 250+ World Map using a custom hide sign script: [[http://server.minecraftaddicts.com/map]] Cache takes 2 hours to render on an Intel Atom 1.6, 2gb ram. Very acceptable. [[http://www.minecraftaddicts.com]]
 * Map for a private SMP Server: [[http://mc.162nd.com/images/mcworld/index.html]] World is 55000 chunks, 10048576 rendered tiles. Private Dedicated server hosted.
 * Map from a semi-private SMP server: [[http://map.smp.em32.net/map/index.html]]  World is approx 84000 chunks.  There are about 36000 rendered tiles (totaling about 3gigs).  Cloudfront hosted
