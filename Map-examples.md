@@ -1,7 +1,6 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world!
 
-75,853 Chunks [[http://ausimus.net/minecraft/tiles/index.html]] Intel Xeon x3440 8 gb Ram 100 Mb/s Ausimus.net Server 216.245.222.211:25565
-
+* 75,853 Chunks [[http://ausimus.net/minecraft/tiles/index.html]] Intel Xeon x3440 8 gb Ram 100 Mb/s Ausimus.net Server 216.245.222.211:25565
 * 250+ World Map using a custom hide sign script: [[http://server.minecraftaddicts.com/map]] Cache takes 2 hours to render on an Intel Atom 1.6, 2gb ram. Very acceptable. [[http://www.minecraftaddicts.com]]
 * Map for a private SMP Server: [[http://mc.162nd.com/images/mcworld/index.html]] World is 55000 chunks, 10048576 rendered tiles. Private Dedicated server hosted.
 * Map from a semi-private SMP server: [[http://map.smp.em32.net/map/index.html]]  World is approx 84000 chunks.  There are about 36000 rendered tiles (totaling about 3gigs).  Cloudfront hosted
@@ -19,5 +18,5 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://www.saturnvalley.org/minemap]] Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
 * B3S Minecraft Server - [[http://mc.op9.com]] - Server contains ~210,000 chunks and runs on a Linode 1536. Initial render took 2 days for chunks, and another 36 hours for tiles. Automated updates render nightly and take between 45 minutes and an hour to complete. Contains minor updates to the template.html to adjust default zoom in order to incorporate the map as an interactive background to the MC server's homepage.
 * SCHNEENET Minecraft Server - [[http://minecraft.schneenet.com]] - Small (~9000 chunks) private server with major modifications including a plugin that shows player locations on the map and chat with in game players. Render script runs both day and night back to back. Full render takes over night (~9 hours) on a 2.8 Ghz Pentium 4. Updates are between 15 minutes to a few hours depending on how much the players explore.
-
 * PC Supremacy Minecraft server, semi-private with about 30 users. Running latest built version. [[http://pcsupremacy.co.uk/minecraftlevel/map/]]
+* [[http://files.fusselwurm.de/minecraft/map/]] - private world w/ ~5 players. map updated daily.
