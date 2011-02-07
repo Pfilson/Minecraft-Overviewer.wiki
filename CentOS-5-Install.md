@@ -16,3 +16,14 @@ CentOS 5 requires python 2.4 in order for the package manager (yum) to function.
 1. Install the following packages: `yum install python26-imaging-devel`
 1. Copy the Imaging headers into the python2.6 include folder: `cp /usr/include/python2.6/Imaging/* /usr/include/python2.6/`
 1. Build the modules: `python26 setup.py build`
+
+# Problems and Solutions
+* **I receive `OSError: [Errno 13] Permission denied` error when I run Overviewer!**
+    * Run this `ls -l /dev/ | grep shm`
+    * If you see `drwxr-xr-x` instead of `drwxrwxrwx` then you have two options.
+        1. Run overviewer as a single process with `-p 1`, or
+        1. Have your server administrator [update the fstab](http://stackoverflow.com/questions/2009278/python-multiprocessing-permission-denied).
+* **I have other issues**
+    * Every other issue that I've come across is mentioned in the documentation in README.rst
+
+
