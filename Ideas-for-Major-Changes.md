@@ -17,3 +17,7 @@ If chunk render speed is improved we can render tiles on the fly, that would sim
 
 ## Bigger cache files (if we keep cache as it is now).
 From profiling data a ~15% of the time is spent in encoding and saving cache files, we can generate bigger cache images (2x2 or 3x3 chunks) maybe this helps to reduce the encoding and saving time. (idea seen in [Issue #52](https://github.com/brownan/Minecraft-Overviewer/issues/issue/52/) ) --Fenixin
+
+## Add Orientation options for rendering
+If you're going to be looking at invalidating previous caches, it may be worth while to add the option to choose a map orientation. [Issue #48](https://github.com/brownan/Minecraft-Overviewer/issues/issue/48) Feel free to ignore since I'm not contributing code.
+--Contre
