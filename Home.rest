@@ -6,6 +6,8 @@ Minecraft Overviewer Wiki
 
 [[Documentation]] - How to run, use, customize, and extend Minecraft Overviewer (under development)
 
+[[Ideas for Major Changes]] - Discussion on major and possibly cache-breaking changes that are wanted.
+
 News
 ====
 * Dec 14 2010
