@@ -1,0 +1,18 @@
+CentOS 5 requires python 2.4 in order for the package manager (yum) to function.  Here is a solution to installing python 2.6 along side it with the required libraries, PIL and NumPy.
+
+# CentOS 5 i386 (32-bit)
+1. TODO
+
+# CentOS 5 x86_64 (64-bit)
+1. Follow the instructions on this page on installing Python 2.6: [Python 2.6 on Centos 5.x](http://ben.timby.com/?p=123)
+1. Install the following packages: `yum install python26-imaging python26-devel`
+1. Download NumPy source: `svn co http://svn.scipy.org/svn/numpy/trunk numpy`
+1. Enter the numpy folder: `cd numpy`
+1. Build numpy: `python26 setup.py build`
+1. Install numpy: `python26 setup.py install`
+1. Replace the first line of overviewer's gmap.py with: `#!/usr/bin/env python26`
+
+# Compiling the C Extension (optional)
+1. Install the following packages: `yum install python26-imaging-devel`
+1. Copy the Imaging headers into the python2.6 include folder: `cp /usr/include/python2.6/Imaging/* /usr/include/python2.6/`
+1. Build the modules: `python26 setup.py build`
