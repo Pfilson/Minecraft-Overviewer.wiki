@@ -24,3 +24,4 @@ Frequently Asked Questions
 * **The full map doesn't display even when fully zoomed out!** Are you using the `-z` option on your commandline? If so, try removing it, or increasing the value you set.
 * **You've added a few feature, but it's not showing up on my map!** You may need to delete the chunk cache and re-render your entire map from scratch.
 * **Overviewer is warning me about not having some "alpha_over" extension!** The *alpha_over* extension is *not* needed, but kinda nice if you have it. See the README for info on how to compile it.
+* **How do I use this on CentOS 5?** CentOS 5 may require Python 2.4, but using the [[CentOS-5-Install]] guide, you can install Python 2.6 along side it.
