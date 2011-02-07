@@ -12,3 +12,5 @@ I still have yet to push my config file code.  It's nearly done and works fairly
 ## Get `python setup.py install` working
 This would involve putting all the free-floating python files into a python package, and moving the front-end code out of `gmap.py` and into its own script (like `overviewer.py` or something). This is a minor feature, but a large code rearrangement, so this might not get done anyway. -- agrif
 
+## No intermediate cache, use tiles and re-render only needed tiles. (as pigmap does)
+If chunk render speed is improved we can render tiles on the fly, that would simplify the way to keep updated a map. I think at the current speed doesn't worth the try, but if we get Minecraft-Overviewer faster it can make a difference. -- Fenixin
