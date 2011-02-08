@@ -21,3 +21,7 @@ From profiling data a ~15% of the time is spent in encoding and saving cache fil
 ## Add Orientation options for rendering
 If you're going to be looking at invalidating previous caches, it may be worth while to add the option to choose a map orientation. [Issue #48](https://github.com/brownan/Minecraft-Overviewer/issues/issue/48) Feel free to ignore since I'm not contributing code.
 --Contre
+
+## Speed improvements
+We should strive to make overviewer as fast as possible.  Pigmap produces very similar output, but runs much quicker.  We should try to achieve pigmap-like speeds (even if this means re-writing some code in C/C++)
+--eminence
