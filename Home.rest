@@ -25,3 +25,4 @@ Frequently Asked Questions
 * **You've added a few feature, but it's not showing up on my map!** You may need to delete the chunk cache and re-render your entire map from scratch.
 * **Overviewer is warning me about not having some "alpha_over" extension!** The *alpha_over* extension is *not* needed, but kinda nice if you have it. See the README for info on how to compile it.
 * **How do I use this on CentOS 5?** CentOS 5 may require Python 2.4, but using the [[CentOS-5-Install]] guide, you can install Python 2.6 along side it.
+* **The background color of the map is black, and I don't like it!** You can change this in the file *config.js*, in the first lines there is a line called *bg_color*. Write there your favourite color in hexadecimal RGB notation.
