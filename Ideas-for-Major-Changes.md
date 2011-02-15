@@ -25,3 +25,5 @@ If you're going to be looking at invalidating previous caches, it may be worth w
 ## Speed improvements
 We should strive to make overviewer as fast as possible.  Pigmap produces very similar output, but runs much quicker.  We should try to achieve pigmap-like speeds (even if this means re-writing some code in C/C++)
 --eminence
+
+One idea for this is to reduce (or provide an option to reduce) the detail of the closest zoom level. Right now Overviewer lets you zoom in *really close*, which is great, but reducing this detail by just a factor of 2 (one zoom level) would improve render speeds considerably for those who want this tradeoff. Suggested by ArmEagle in [Issue #244](https://github.com/brownan/Minecraft-Overviewer/issues/issue/244/) -- agrif
