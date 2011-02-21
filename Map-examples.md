@@ -5,7 +5,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * Map for a private SMP Server: [[http://mc.162nd.com/images/mcworld/index.html]] World is 55000 chunks, 10048576 rendered tiles. Private Dedicated server hosted.
 * Map from a semi-private SMP server: [[http://map.smp.em32.net/map/index.html]]  World is approx 84000 chunks.  There are about 36000 rendered tiles (totaling about 3gigs).  Cloudfront hosted
 * Great example map: [[http://server.minecraft.name/map/]] ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
-* Another example map: [[http://thedailyautist.com/map/]] ~615K chunks (~2.6GB). Continuously runs incremental updates (using --chunklist) that take a few hours depending on player activity. Full map data (cache + tiles) uses ~174GB.
+* Another example map: [[http://thedailyautist.com/map/]] ~810K chunks (~3.5GB). Continuously runs incremental updates (using --chunklist) that take a few hours depending on player activity. Full map data (cache + tiles) uses ~220GB.
 * [[AncientCraft|http://ancientcraft.net/#map]] ~15000 chunks, using a customized version of the Doku+Johnsmith Texture Pack. The resulting map takes ~500MB of space.
 * [[http://minecraft.novylen.net/map]] - about 700,000 chunks at the time of writing [Feb 1 2011],  Incremental updates every three hours take about an hour to 90 minutes.  --rbos
 * Quarter To Three's map [[(day version)|http://qt3minecraft.project357.com/map/]] [[(night version)|http://qt3minecraft.project357.com/map-night/]]. The forum thread is [[here.|http://www.quartertothree.com/game-talk/showthread.php?t=60679]]
