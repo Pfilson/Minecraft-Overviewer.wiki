@@ -19,6 +19,11 @@ News
 
   Sorry I haven't been working on this much. This semester got really busy for me. -Andrew
 
+* Jan 26 2011
+
+  Support for the McRegion format has been added.  Please test it out and report any bugs you find.
+  -eminence
+
 Frequently Asked Questions
 =====================
 * **The full map doesn't display even when fully zoomed out!** Are you using the `-z` option on your commandline? If so, try removing it, or increasing the value you set.
