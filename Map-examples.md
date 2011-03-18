@@ -1,5 +1,6 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world!
 
+* Awesome, huge map: [[http://minecraftonline.com/map/]] ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
 * 473MB world folder [[http://minecraft.wothgaming.com/ServerMaps/Creative/]] Intel Core 2 Quad Q6600 6GB RAM 3 hour daily update at midnight.  Server is minecraft.wothgaming.com
 * 75,853 Chunks [[http://ausimus.net:8123/]] Intel Xeon x3440 8 gb Ram 100 Mb/s Ausimus.net Server 216.245.222.211:25565
 * 250+ World Map using a custom hide sign script: [[http://server.minecraftaddicts.com/map]] Cache takes 2 hours to render on an Intel Atom 1.6, 2gb ram. Very acceptable. [[http://www.minecraftaddicts.com]]
