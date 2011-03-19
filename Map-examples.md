@@ -23,3 +23,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * PC Supremacy Minecraft server, semi-private with about 30 users. Running latest built version. [[http://pcsupremacy.co.uk/minecraftlevel/map/]]
 * [[http://files.fusselwurm.de/minecraft/map/]] - private world w/ ~5 players. map updated daily.
 * [[http://www.itsnew.fr/map-hq/]] - 132400 chunks - Public french server - Take about 7 hours to create the map, on Bi-Xeon quad. Updated daily. 
+* [[http://map.playstuff.net/]] - Private map, 4 different renders of same map, 3.8GB of tiles per map.
