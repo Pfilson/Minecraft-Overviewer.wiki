@@ -2,6 +2,8 @@
 Minecraft Overviewer Wiki
 ===================
 
+Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channels=overviewer]]!
+
 [[Map Examples]] - Post links to your rendered maps here!
 
 [[Documentation]] - How to run, use, customize, and extend Minecraft Overviewer (under development)
