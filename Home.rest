@@ -27,7 +27,8 @@ News
   -eminence
 
 * March 23 2011
-Overviewer development is still very active.  We are currently working on a new version that promises to be several times after and more flexible.  You can follow the development [[here|https://github.com/brownan/Minecraft-Overviewer/issues#issue/271]], [[here|https://github.com/agrif/Minecraft-Overviewer/commits/dtt-c-render]], or in #overviewer on freenode
+
+   Overviewer development is still very active.  We are currently working on a new version that promises to be several times faster and more flexible.  You can follow the development [[here|https://github.com/brownan/Minecraft-Overviewer/issues#issue/271]], [[here|https://github.com/agrif/Minecraft-Overviewer/commits/dtt-c-render]], or in #overviewer on freenode
    -eminence
 
 Frequently Asked Questions
