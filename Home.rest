@@ -26,6 +26,10 @@ News
   Support for the McRegion format has been added.  Please test it out and report any bugs you find.
   -eminence
 
+* March 23 2011
+Overviewer development is still very active.  We are currently working on a new version that promises to be several times after and more flexible.  You can follow the development [[here|https://github.com/brownan/Minecraft-Overviewer/issues#issue/271], [[here|https://github.com/agrif/Minecraft-Overviewer/commits/dtt-c-render]], or in #overviewer on freenode
+   -eminence
+
 Frequently Asked Questions
 =====================
 * **The full map doesn't display even when fully zoomed out!** Are you using the `-z` option on your commandline? If so, try removing it, or increasing the value you set.
