@@ -12,6 +12,17 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 
 News
 ====
+
+* March 23 2011
+
+   Overviewer development is still very active.  We are currently working on a new version that promises to be several times faster and more flexible.  You can follow the development [[here|https://github.com/brownan/Minecraft-Overviewer/issues#issue/271]], [[here|https://github.com/agrif/Minecraft-Overviewer/commits/dtt-c-render]], or in #overviewer on freenode
+   -eminence
+
+* Feb 26 2011
+
+  Support for the McRegion format has been added.  Please test it out and report any bugs you find.
+  -eminence
+
 * Dec 14 2010
 
   Version 0.0.5 is released, and a Windows binary had been uploaded. Thanks to all the contributors that have picked up the slack in my absence!
@@ -20,16 +31,6 @@ News
 * Oct 31 2010
 
   Sorry I haven't been working on this much. This semester got really busy for me. -Andrew
-
-* Feb 26 2011
-
-  Support for the McRegion format has been added.  Please test it out and report any bugs you find.
-  -eminence
-
-* March 23 2011
-
-   Overviewer development is still very active.  We are currently working on a new version that promises to be several times faster and more flexible.  You can follow the development [[here|https://github.com/brownan/Minecraft-Overviewer/issues#issue/271]], [[here|https://github.com/agrif/Minecraft-Overviewer/commits/dtt-c-render]], or in #overviewer on freenode
-   -eminence
 
 Frequently Asked Questions
 =====================
