@@ -15,6 +15,7 @@ You will want the C++ version (Microsoft® Visual C++® 2010 Express)
 1. Get the latest source code from github
 2. From the Start menu, navigate to the 'Microsoft Visual Studio 2010 Express' and open the 'Visual Studio Command Prompt (2010)' shortcut.
 3. cd to the folder containing the Overviewer source code
+4. Copy Imaging.h and ImPlatform.h from your PIL installation into the current working directory
 4. First try a build:
 
     c:\python26\python setup.py build
@@ -31,7 +32,12 @@ If the build was successful, there should be a c_overviewer.pyd file in your cur
 
 ### Building with mingw
 
-TODO fill out this section
+1. Open a MinGW shell
+2. cd to the Overviewer directory
+3. Copy Imaging.h and ImPlatform.h from your PIL installation into the current working directory
+4. Build:
+
+    python setup.py --compiler=mingw32
 
 ## Linux
 
