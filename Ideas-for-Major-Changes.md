@@ -27,3 +27,5 @@ We should strive to make overviewer as fast as possible.  Pigmap produces very s
 --eminence
 
 One idea for this is to reduce (or provide an option to reduce) the detail of the closest zoom level. Right now Overviewer lets you zoom in *really close*, which is great, but reducing this detail by just a factor of 2 (one zoom level) would improve render speeds considerably for those who want this tradeoff. Suggested by ArmEagle in [Issue #244](https://github.com/brownan/Minecraft-Overviewer/issues/issue/244/) -- agrif
+
+Or the ability to specify a maximum and a minimum zoom level. Then like chunklist you can render updates for a specific zoom level. -- BarryCarlyon
