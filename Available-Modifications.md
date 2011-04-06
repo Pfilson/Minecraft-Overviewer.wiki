@@ -5,3 +5,10 @@ Listed below are modifications that advanced users may chose to impliment into t
 
 **Minecraft Sundial** [[https://github.com/sunkid/minecraft-sundial/]] - Will show your ingame server time as an overlay onto the Overviewer Map.
 ***
+![mapmarkers](http://i.imgur.com/WYLeV.jpg)
+
+**MapMarkers** [[http://tj09.net/minecraft/MapMarkers/]] - A bukkit plugin and overviewer javascript file to show ingame player positions live on the rendered Overviewer map. 
+***
+![playeravatars](http://i.imgur.com/GdEKW.jpg)
+
+**Player Avatars** [[https://github.com/ethzero/Minecraft-Overviewer-Addons/tree/master/Player-Avatar]] - This php script takes the MapMarkers script one level deeper and renders the avatar of the players as their character face. This script requires the MapMarkers mod.
