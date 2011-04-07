@@ -23,6 +23,8 @@ While the C extension used to be optional, and simply fixed water grid lines, it
  [downloads page]: https://github.com/brownan/Minecraft-Overviewer/downloads
  [agrif]: https://github.com/agrif
 
+If you are interested in building the C extension your self, please see the [[Build-Instructions]] page.
+
 ## Rendermodes and Multi-layer Rendering
 
 Overviewer now supports rendering multiple modes (lighting, night, spawn, ...) at the same time, and presenting all of them on the same page, with controls to toggle between them. To do this, give Overviewer a list of modes to render, separated by commas. For example, `./overviewer.py --rendermodes=lighting,night [world] [output dir]`.
