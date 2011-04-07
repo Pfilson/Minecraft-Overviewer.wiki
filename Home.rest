@@ -10,6 +10,8 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 
 [[Ideas for Major Changes]] - Discussion on major and possibly cache-breaking changes that are wanted.
 
+[[Available Modifications]] - Addons, mods and scripts that can enhance the power of Overviewer's output.
+
 News
 ====
 
