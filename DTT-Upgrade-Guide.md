@@ -35,6 +35,11 @@ Run Overviewer with --help to see a list of all the supported rendermodes.
 
 ## About *settings.py*
 
+settings.py is a new python-based configuration file.  It should be simple to use for basic configuration settings, but powerful enough for advanced users, since settings.py can use any Python function or module.  All of the accepted variables are documented in the file sample.settings.py, along with their type and default value.  
+
+Note that some of the examples in sample.settings.py have not been tested yet and may not work exactly as given.  
+
+
 ## About the Chunk-based Cache
 
 Overviewer used to cache rendered images of each chunk, and (by default) stored them alongside the chunks themselves. After the DTT changes, this chunk cache no longer exists. Instead, Overviewer relies on the tiles alone as a cache. This is *much* simpler, both to maintain and to use, and a little faster. As a consequence, the `--cachedir` option has been removed, since there is no need anymore.
