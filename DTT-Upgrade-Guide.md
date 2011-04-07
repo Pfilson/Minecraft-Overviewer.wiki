@@ -29,6 +29,8 @@ Overviewer now supports rendering multiple modes (lighting, night, spawn, ...) a
 
 It used to be that you had to edit *config.js* manually, and render each tileset manually, which was a bit of a pain. This is no longer required. You may need to update your render system to take advantage of this, if you used to do it manually.
 
+Run Overviewer with --help to see a list of all the supported rendermodes.
+
 ## About *settings.py*
 
 ## About the Chunk-based Cache
