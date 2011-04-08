@@ -1,3 +1,5 @@
+**Note: With the latest DTT code, this guide is obsolete.  Please see the [[DTT Upgrade Guide]] for more info**
+
 # Layers
 
 ## Rendering
