@@ -1,5 +1,7 @@
 In March 2011, many contributors helped in developing what was called the "direct-to-tiles" or "dtt-c-render" branch. This branch is significantly faster than the old version of Overviewer, and has a few nice extra features. This guide is aimed at helping people who are already familiar with Overviewer get up to speed on the new changes.
 
+If you are a new to Minecraft Overviewer, please see the [[Quick Start Guide]] instead.
+
 (For a *much* more detailed list, with every commit, see [here][commits].)
 
  [commits]: https://github.com/brownan/Minecraft-Overviewer/compare/4aa7ff...e5660b
@@ -31,7 +33,7 @@ Overviewer now supports rendering multiple modes (lighting, night, spawn, ...) a
 
 It used to be that you had to edit *config.js* manually, and render each tileset manually, which was a bit of a pain. This is no longer required. You may need to update your render system to take advantage of this, if you used to do it manually.
 
-Run Overviewer with --help to see a list of all the supported rendermodes.
+Run Overviewer with --list-rendermodes to see a list of all the supported rendermodes.
 
 ## About *settings.py*
 
