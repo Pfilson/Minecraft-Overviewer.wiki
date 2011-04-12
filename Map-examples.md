@@ -18,3 +18,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://pcsupremacy.co.uk/minecraftlevel/map/]] : PC Supremacy Minecraft server, semi-private with about 30 users. Running latest built version.
 * [[http://files.fusselwurm.de/minecraft/map/]] : private world w/ ~5 players. map updated daily.
 * [[http://www.itsnew.fr/map-hq/]] : 132400 chunks - Public french server - Take about 7 hours to create the map, on Bi-Xeon quad. Updated daily. 
+* [[http://anbservers.net/minemap/minemap]] : White list Assault -N- Battery community server ~10 players, ~200000 chunks, updated once a week. 
