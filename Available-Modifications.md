@@ -17,4 +17,5 @@ Listed below are modifications that advanced users may chose to impliment into t
 
 **WorldGuard2OverviewerRegion** [[https://github.com/pironic/WG2OvR]] - This php script takes the regions regions definned in WorldGuard, and outputs them in isometric cubes on your overviewer map.
 
-
+***
+**Re-Packaged Overviewer (with Add-ons)** [[https://github.com/FabianN/Minecraft-Overviewer]] - This is a fork of overviewer with add-ons included. Comes with MapMarkers, Player Avatars, Sundial, and WG2OvR. All you need to do is point WG2OvR and Sundial to the location of your regions.yml and level.dat files (details are in the README).
