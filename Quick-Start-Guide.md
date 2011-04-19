@@ -39,10 +39,12 @@ Overviewer has a lot of features beyond generating the simple map we started wit
 
 ### Render Modes
 
-Overviewer supports many a few different rendermodes. Run `./overviewer.py --list-rendermodes` to get a list. Two of the most popular rendermodes are *lighting* and *night*, which draw shadows for the corresponding time of day. To tell Overviewer what rendermode to use, run
+Overviewer supports many different rendermodes. Run `./overviewer.py --list-rendermodes` to get a list. Two of the most popular rendermodes are *lighting* and *night*, which draw shadows for the corresponding time of day. To tell Overviewer what rendermode to use, run
+
     ./overviewer.py --rendermodes=lighting WorldName output/dir/
 
 You can also specify multiple rendermodes at once, and Overviewer will render them all and let you toggle between them on the generated web page. To get both *lighting* and *night* on the same page, run
+
     ./overviewer.py --rendermodes=lighting,night WorldName output/dir/
 
 ### Biomes
