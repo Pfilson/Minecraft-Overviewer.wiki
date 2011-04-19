@@ -19,8 +19,10 @@ CentOS 5 uses an older version of Python, and Overviewer does not run out-of-the
 Overviewer is a command-line application, and so it needs to be run from the command line. Open a terminal window and navigate to wherever you downloaded Overviewer. For pre-compiled Windows builds, the command is `overviewer.exe`. For other systems, it's `./overviewer.py`.
 
 To generate your map, run
-    overviewer.exe WorldName path\to\output\                  # on windows, or
+
+    overviewer.exe WorldName path\to\output\                 # on windows, or
     ./overviewer.py WorldName path/to/output/                 # on other systems
+
 where `WorldName` is the name of the world you want to render, and `path/to/output` is the place where you want to store the rendered world. The first render can take a while, depending on the size of your world. You can, if you want to, provide a path to the world you want to render, instead of providing a world name and having Overviewer auto-discover the world path.
 
 When the render is done, open up *index.html* in the folder you rendered to. Pretty cool, huh? You can even upload this map to a web server to share with others!
