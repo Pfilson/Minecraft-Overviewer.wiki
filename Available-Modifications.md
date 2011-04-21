@@ -15,7 +15,13 @@ Listed below are modifications that advanced users may chose to impliment into t
 ***
 ![WG2OvR](http://i.imgur.com/DLD8W.jpg)
 
-**WorldGuard2OverviewerRegion** [[https://github.com/pironic/WG2OvR]] - This php script takes the regions regions definned in WorldGuard, and outputs them in isometric cubes on your overviewer map.
+**WorldGuard2OverviewerRegion** [[https://github.com/pironic/Minecraft-Overviewer-Addons/tree/master/WG2OvR]] - This php script takes the regions defined in WorldGuard, and outputs them in isometric cubes on your overviewer map.
 
 ***
 **Re-Packaged Overviewer (with Add-ons)** [[https://github.com/FabianN/Minecraft-Overviewer]] - This is a fork of overviewer with add-ons included. Comes with MapMarkers, Player Avatars, Sundial, and WG2OvR. All you need to do is point WG2OvR and Sundial to the location of your regions.yml and level.dat files (details are in the README).
+
+***
+![MCWeather](http://i.imgur.com/z1KMh.jpg)
+
+**MCWeather** [[https://github.com/pironic/Minecraft-Overviewer-Addons/tree/master/mcweather]] - Add a current weather and forecast icon to your Overviewer map.
+
