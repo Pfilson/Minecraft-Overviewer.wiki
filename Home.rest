@@ -15,6 +15,10 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 News
 ====
 
+* April 29 2011
+
+    The dtt-c-render branch has finally been merged into master!  Please check the [[Documentation]] section of our wiki for details on some of the changes.  --eminence
+
 * April 4 2011
 
     We have just pushed some next-generation code to a branch called 'dtt-c-render'.  This version is much faster and will be the basis for new development.  Please try it out and let us know what you think.  See all this [[comment|https://github.com/brownan/Minecraft-Overviewer/issues#issue/271/comment/953360]]  --eminence
