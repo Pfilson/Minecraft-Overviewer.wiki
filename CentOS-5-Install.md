@@ -18,7 +18,7 @@ I have not tried this myself, but if you want to avoid compiling numpy yourself,
 1. `wget http://download.opensuse.org/repositories/home:/ashigabou/CentOS_5/x86_64/python-numpy-1.2.0-1.4.x86_64.rpm`
 1. `rpm -ivh python-numpy-1.2.0-1.4.x86_64.rpm`
 
-# Compiling the C Extension (optional)
+# Compiling the C Extension (required)
 1. Install the following packages: `yum install python26-imaging-devel`
 1. Copy the Imaging headers into the python2.6 include folder: `cp /usr/include/python2.6/Imaging/* /usr/include/python2.6/`
 1. Build the modules: `python26 setup.py build`
