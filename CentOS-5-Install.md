@@ -10,7 +10,7 @@ CentOS 5 requires python 2.4 in order for the package manager (yum) to function.
 1. Enter the numpy folder: `cd numpy`
 1. Build numpy: `python26 setup.py build`
 1. Install numpy: `python26 setup.py install`
-1. Replace the first line of overviewer's gmap.py with: `#!/usr/bin/env python26`
+1. Replace the first line of overviewer.py with: `#!/usr/bin/env python26`
 
 ## Avoid compiling
 I have not tried this myself, but if you want to avoid compiling numpy yourself, there is an rpm that I have found:
