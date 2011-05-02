@@ -21,6 +21,6 @@ Listed below are modifications that advanced users may chose to impliment into t
 **MCWeather** [[https://github.com/pironic/Minecraft-Overviewer-Addons/tree/master/mcweather]] - Add a current weather and forecast icon to your Overviewer map.
 
 ***
-**Re-Packaged Overviewer (with Add-ons)** [[https://github.com/FabianN/Minecraft-Overviewer]] - This is a fork of overviewer with add-ons included. Comes with MapMarkers, Player Avatars, Sundial, and WG2OvR. All you need to do is point WG2OvR and Sundial to the location of your regions.yml and level.dat files (details are in the README).
+**Re-Packaged Overviewer (with Add-ons)** [[https://github.com/FabianN/Minecraft-Overviewer]] - This is a fork of overviewer with add-ons included. Comes with MapMarkers, Player Avatars, Sundial, WG2OvR, and mcweather. All you need to do is point WG2OvR, mcweather, and Sundial to the location of your regions.yml and level.dat files (details are in the README).
 
 
