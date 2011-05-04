@@ -59,4 +59,4 @@ Then to build:
 3. Find the path to libImaging in the PIL source tree
 4. Build minecraft overviewer with the path from step 3 as the value for C_INCLUDE_PATH:
 
-    C_INCLUDE_PATH=<path from step 3> python ./setup.py build
+    C_INCLUDE_PATH="path from step 3" python ./setup.py build
