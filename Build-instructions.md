@@ -41,7 +41,7 @@ If the build was successful, there should be a c_overviewer.pyd file in your cur
 
 ## Linux
 
-You will need the gcc compiler, which is normally installed by default. 
+You will need the gcc compiler and a working build environment. On Ubuntu and Debian, this can be done by installing build-essential.
 
 You will need the following packages (at least):
 
