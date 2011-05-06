@@ -1,6 +1,5 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world! Your map must be publicly available at the links below to remain on this list as it is semi-maintained.
 
-* [[http://meincraft.eu/map]] : huge map, renders every night at 4´ !
 * [[http://orolo.gamma-level.com/mco-renders/brownan.master/]] : small test map, regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
 * [[http://minecraft.writhem.com/]] : Real world render used for developer testing and development; Unlisted Semi-Private server; usually contains most plugins that are available in the [[Available Modifications]] wiki page.
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
@@ -19,3 +18,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://files.fusselwurm.de/minecraft/map/]] : private world w/ ~5 players. map updated daily.
 * [[http://www.itsnew.fr/map-hq/]] : 132400 chunks - Public french server - Take about 7 hours to create the map, on Bi-Xeon quad. Updated daily. 
 * [[http://anbservers.net/minemap/minemap]] : White list Assault -N- Battery community server ~10 players, ~200000 chunks, updated once a week. 
+* [[http://meincraft.eu/map]] : huge map, renders every night at 4´ !
