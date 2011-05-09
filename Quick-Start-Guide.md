@@ -10,7 +10,7 @@ If you are running Windows, you can download a pre-compiled version of Overviewe
 
 For other systems (such as Linux or Mac OS X), you will need to download the source and compile it yourself. You can download a source tarball directly [here][tarball], or you can clone the git repository directly. To compile, see [[Build Instructions]].
 
- [tarball]: https://github.com/brownan/Minecraft-Overviewer/tarball/dtt-c-render
+ [tarball]: https://github.com/brownan/Minecraft-Overviewer/tarball/master
 
 CentOS 5 uses an older version of Python, and Overviewer does not run out-of-the-box on CentOS. See the [[CentOS 5 Install]] guide for instructions for this system.
 
