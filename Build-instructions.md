@@ -56,7 +56,8 @@ Then to build:
 
 1. Download the source code for PIL from http://www.pythonware.com/products/pil/
 2. Compile the PIL code (python ./setup.py build)
-3. Find the path to libImaging in the PIL source tree
-4. Build minecraft overviewer with the path from step 3 as the value for C_INCLUDE_PATH:
+3. Install PIL (sudo python ./setup.py install)
+4. Find the path to libImaging in the PIL source tree
+5. Build minecraft overviewer with the path from step 3 as the value for C_INCLUDE_PATH:
 
     C_INCLUDE_PATH="path from step 3" python ./setup.py build
