@@ -37,7 +37,7 @@ If the build was successful, there should be a c_overviewer.pyd file in your cur
 3. Copy Imaging.h and ImPlatform.h from your PIL installation into the current working directory
 4. Build:
 
-    python setup.py --compiler=mingw32
+    python setup.py build --compiler=mingw32
 
 ## Linux
 
