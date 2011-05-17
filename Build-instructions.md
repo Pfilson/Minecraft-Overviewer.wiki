@@ -61,3 +61,22 @@ Then to build:
 5. Build minecraft overviewer with the path from step 3 as the value for C_INCLUDE_PATH:
 
     C_INCLUDE_PATH="path from step 3" python ./setup.py build
+
+The following script (copied into your MCO source directory) should handle everything for you:
+
+```
+#!/bin/bash
+
+# start with a clean place to work
+python ./setup.py clean
+
+# get PIL
+if [ ! -d "`pwd`/Imaging-1.1.7/libImaging" ]; then
+    /usr/bin/curl -o imaging.tgz http://effbot.org/media/downloads/Imaging-1.1.7.tar.gz
+    tar xzf imaging.tgz
+    rm imaging.tgz
+fi
+
+# build MCO
+C_INCLUDE_PATH="`pwd`/Imaging-1.1.7/libImaging" python ./setup.py build
+```
