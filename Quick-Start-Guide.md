@@ -31,7 +31,7 @@ Incremental updates are just as easy, and a lot faster. If you go and change som
 
 ### Running Overviewer on a Server
 
-Overviewer uses the *terrain.png* file that comes with the Minecraft client to render its maps. If you're running on the server, chances are the Minecraft client isn't installed. If Overviewer tells you it can't find *terrain.png*, either install the client on your server, or extract the *terrain.png* file from *minecraft.jar*, and put it in the same directory as Overviewer.
+There are special considerations when running Overviewer on a server. For information on how to do this, see [[Running Overviewer on a Server]].
 
 ## Extra Features
 
