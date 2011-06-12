@@ -4,7 +4,7 @@ If you are not a new user, but instead want help on upgrading to the DTT branch,
 
 ## Getting Overviewer
 
-If you are running Windows, you can download a pre-compiled version of Overviewer on [the downloads page][downloads]. Both 32 and 64 bit versions are available. ([[C Runtime Libraries are required|http://www.microsoft.com/downloads/en/details.aspx?FamilyID=a7b7a05e-6de6-4d3a-a423-37bf0912db84]].)
+If you are running Windows, you can download a pre-compiled version of Overviewer on [the downloads page][downloads]. Both 32 and 64 bit versions are available. ([[2008 C Runtime Libraries are required|http://www.microsoft.com/downloads/en/details.aspx?FamilyID=9b2da534-3e03-4391-8a4d-074b9f2bc1bf]].)
 
  [downloads]: https://github.com/brownan/Minecraft-Overviewer/downloads
 
