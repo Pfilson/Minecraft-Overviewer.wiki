@@ -17,6 +17,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://minecraft.schneenet.com]] : SCHNEENET Minecraft Server - Small (~9000 chunks) private server with major modifications including a plugin that shows player locations on the map and chat with in game players. Render script runs both day and night back to back. Full render takes over night (~9 hours) on a 2.8 Ghz Pentium 4. Updates are between 15 minutes to a few hours depending on how much the players explore.
 * [[http://pcsupremacy.co.uk/minecraftlevel/map/]] : PC Supremacy Minecraft server, semi-private with about 30 users. Running latest built version.
 * [[http://files.fusselwurm.de/minecraft/map/]] : private world w/ ~5 players. map updated daily.
-* [[http://www.itsnew.fr/map-hq/]] : Huge map, 22GB tiles - French server - Updated daily. 
+* [[http://www.itsnew.fr/map-hq/]] : Huge map, 22GB tiles - French server 100 slots - Updated daily. 
 * [[http://anbservers.net/minemap/minemap]] : White list Assault -N- Battery community server ~10 players, ~200000 chunks, updated once a week. 
 * [[http://server.minecraft.name/map/]] : Great example map, ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
