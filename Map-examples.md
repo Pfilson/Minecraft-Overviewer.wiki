@@ -1,5 +1,6 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world! Your map must be publicly available at the links below to remain on this list as it is semi-maintained.
 
+* [[http://succexy.com/overviewer/]] : private server, ~10 active players, ~250MB world.
 * [[http://sixgun.org/map]] : Server of the Linux Outlaws community, world size around 250 MB with ca. 80 players - vanilla Overviewer, multiple rendermodes
 * [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am
 * [[http://overviewer.org/example/]] : small test map, regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
