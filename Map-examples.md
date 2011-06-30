@@ -1,5 +1,6 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world! Your map must be publicly available at the links below to remain on this list as it is semi-maintained.
 
+* [[http://ssd.servehttp.com/minecraft/map/]] : semi-private server, ~5 people and looking for more. Uses latest build. approx. 327,500 tiles. Includes a castle, pirate ship, cactus fort, subway system and actively being built.
 * [[http://succexy.com/overviewer/]] : private server, ~10 active players, ~250MB world.
 * [[http://sixgun.org/map]] : Server of the Linux Outlaws community, world size around 250 MB with ca. 80 players - vanilla Overviewer, multiple rendermodes
 * [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am
