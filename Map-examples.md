@@ -23,3 +23,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://www.itsnew.fr/map-hq/]] : Huge map, 22GB tiles - French server 100 slots - Updated daily. 
 * [[http://anbservers.net/minemap/minemap]] : White list Assault -N- Battery community server ~10 players, ~200000 chunks, updated once a week. 
 * [[http://server.minecraft.name/map/]] : Great example map, ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
+* [[http://minecraft404.net/map/]]: Public Australian Server, Setup for creative play. 10-20 Active users.
