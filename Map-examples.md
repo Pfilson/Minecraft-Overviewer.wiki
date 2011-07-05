@@ -1,10 +1,5 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world! Your map must be publicly available at the links below to remain on this list as it is semi-maintained.
 
-* [[http://MCearth.lawsofminecraft.com]] : 7.5 GB, Normal, Night and Cave with spawn overlay ~80 Active players a month, [[http://forum.lawsofminecraft.com/viewtopic.php?f=13&t=418]] Whitelist and BigBrother protected. Australian!
-* [[http://ssd.servehttp.com/minecraft/map/]] : semi-private server, ~5 people and looking for more. Uses latest build. approx. 327,500 tiles. Includes a castle, pirate ship, cactus fort, subway system and actively being built.
-* [[http://succexy.com/overviewer/]] : private server, ~10 active players, ~250MB world.
-* [[http://sixgun.org/map/community]] : Server of the Linux Outlaws community, world size around 250 MB with ca. 80 players - vanilla Overviewer, multiple rendermodes
-* [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am
 * [[http://overviewer.org/example/]] : small test map, regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
 * [[http://minecraft.writhem.com/]] : Real world render used for developer testing and development; Unlisted Semi-Private server; usually contains most plugins that are available in the [[Available Modifications]] wiki page.
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
@@ -24,3 +19,8 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://anbservers.net/minemap/minemap]] : White list Assault -N- Battery community server ~10 players, ~200000 chunks, updated once a week. 
 * [[http://server.minecraft.name/map/]] : Great example map, ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
 * [[http://minecraft404.net/map/]]: Public Australian Server, Setup for creative play. 10-20 Active users.
+* [[http://MCearth.lawsofminecraft.com]] : 7.5 GB, Normal, Night and Cave with spawn overlay ~80 Active players a month, [[http://forum.lawsofminecraft.com/viewtopic.php?f=13&t=418]] Whitelist and BigBrother protected. Australian!
+* [[http://ssd.servehttp.com/minecraft/map/]] : semi-private server, ~5 people and looking for more. Uses latest build. approx. 327,500 tiles. Includes a castle, pirate ship, cactus fort, subway system and actively being built.
+* [[http://succexy.com/overviewer/]] : private server, ~10 active players, ~250MB world.
+* [[http://sixgun.org/map/community]] : Server of the Linux Outlaws community, world size around 250 MB with ca. 80 players - vanilla Overviewer, multiple rendermodes
+* [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am
