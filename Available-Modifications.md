@@ -25,6 +25,13 @@ Listed below are modifications that advanced users may chose to impliment into t
 
 **Menus** [[http://code.google.com/p/overviewer-menus/]] - Allows other addon developers to create simple menus.
 
+***
+![Online Players (Updated)]
+Add a list of clickable links that displays players online. Updated for build June20th build.
+
+Base code by pironic & ethzero of github, I simply updated it and moved the styling to the overviewer.css
+
+[[https://github.com/KariTrace/Overviewer-Players-Online-Update]]
 
 ***
 **Re-Packaged Overviewer (with Add-ons)** [[https://github.com/FabianN/Minecraft-Overviewer]] - This is a fork of overviewer with add-ons included. Comes with MapMarkers, Player Avatars, Sundial, WG2OvR, and mcweather. All you need to do is point WG2OvR, mcweather, and Sundial to the location of your regions.yml and level.dat files (details are in the README).
