@@ -26,7 +26,7 @@ Listed below are modifications that advanced users may chose to impliment into t
 **Menus** [[http://code.google.com/p/overviewer-menus/]] - Allows other addon developers to create simple menus.
 
 ***
-![Online Players (Updated)]
+**Online Players**
 Add a list of clickable links that displays players online. Updated for build June20th build.
 
 Base code by pironic & ethzero of github, I simply updated it and moved the styling to the overviewer.css
