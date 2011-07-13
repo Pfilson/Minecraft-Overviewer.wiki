@@ -6,6 +6,7 @@ CentOS 5 requires python 2.4 in order for the package manager (yum) to function.
 # CentOS 5 x86_64 (64-bit)
 1. Follow the instructions on this page on installing Python 2.6: [Python 2.6 on Centos 5.x](http://ben.timby.com/?p=123)
 1. Install the following packages: `yum install python26-imaging python26-devel`
+1. Make sure you have a compiler installed: `yum groupinstall 'Development Tools'`
 1. Download NumPy source: `svn co http://svn.scipy.org/svn/numpy/trunk numpy`
 1. Enter the numpy folder: `cd numpy`
 1. Build numpy: `python26 setup.py build`
