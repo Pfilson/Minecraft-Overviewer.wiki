@@ -33,4 +33,5 @@ I have not tried this myself, but if you want to avoid compiling numpy yourself,
 * **I have other issues**
     * Every other issue that I've come across is mentioned in the documentation in README.rst
 
-
+* **Overviewer reports a syntax error**
+    * Make sure you're using the right version of python.  Specifically, either follow step #8 above ("Replace the first line of overviewer.py..."), or make sure that you're using "python26 overviewer.py ..." and _not _"python overviewer.py ..."
