@@ -14,7 +14,9 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 
 News
 ====
+
 * July 14 2011
+
    Progress continues, possible cave/subway render mode and configurable direction (North being in any corner, upper-right, upper-left, etc) in development. Check the Issues area for more details. --KT
 
 * April 29 2011
