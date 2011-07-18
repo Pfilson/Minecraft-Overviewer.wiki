@@ -25,4 +25,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://sixgun.org/map/community]] : Server of the Linux Outlaws community, world size around 250 MB with ca. 80 players - vanilla Overviewer, multiple rendermodes
 * [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am
 * [[http://mc.gnd-tech.com]] : 300MB medium size map and ~15 active players. Renders every night at 2:30am
-* [[http://scs-game.dyndns.org/overviewer]] : 500MB map on an server with ~40 white-listed players. Uses 4 layers and biome tinting. Updates every night at 4 am (GMT+1, Germany)
+* [[http://scs-game.dyndns.org/overviewer]] : 500MB map on an server with ~40 white-listed players. Uses 4 layers and biome tinting. Updates every night at 5am (GMT+1, Germany)
