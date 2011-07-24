@@ -27,3 +27,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://mc.gnd-tech.com]] : 300MB medium size map and ~15 active players. Renders every night at 2:30am
 * [[http://scs-game.dyndns.org/overviewer]] : 500MB map on an server with ~40 white-listed players. Uses 4 layers and biome tinting. Updates every night at 5am (GMT+1, Germany)
 * [[http://minecraft.karui.fr/]] : private server, ~10 white-listed players, ~500MB world. Renders normal, night and cave every morning at 6am. PNGs are optimized using pngout and served with nginx. Full rendering takes less than an hour on AMD X6 with 8Gb RAM, but full PNG optimization takes more than 10 hours.
+* [[http://sucs.org/~tswsl1989/minecraft/]] : Private server. Just under 3.5 hours for a full render (normal, night, lighting and spawn). Uses master branch of [[http://github.com/tswsl1989/Minecraft-Overviewer]]. World ~250MB, Output ~5.0GB. Updated every 4 hours.
