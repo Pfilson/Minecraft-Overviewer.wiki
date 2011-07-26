@@ -4,23 +4,11 @@ If you are not a new user, but instead want help on upgrading to the DTT branch,
 
 ## Getting Overviewer
 
-If you are running Windows, you can download a pre-compiled version of Overviewer on [the downloads page][downloads]. Both 32 and 64 bit versions are available. (For 32 bit, you may need to install the [VC++ 2008][2008-32] and [VC++ 2010][2010-32] redistributables. For 64 bit, you'll want these instead: [VC++ 2008][2008-64] and [VC++ 2010][2010-64].)
-
- [downloads]: https://github.com/brownan/Minecraft-Overviewer/downloads
- [2008-32]: http://www.microsoft.com/downloads/en/details.aspx?FamilyID=9b2da534-3e03-4391-8a4d-074b9f2bc1bf
- [2010-32]: http://www.microsoft.com/downloads/en/details.aspx?familyid=a7b7a05e-6de6-4d3a-a423-37bf0912db84
- [2008-64]: http://www.microsoft.com/downloads/en/details.aspx?familyid=bd2a6171-e2d6-4230-b809-9a8d7548c1b6
- [2010-64]: http://www.microsoft.com/download/en/details.aspx?id=14632
-
-For other systems (such as Linux or Mac OS X), you will need to download the source and compile it yourself. You can download a source tarball directly [here][tarball], or you can clone the git repository directly. To compile, see [[Build Instructions]].
-
- [tarball]: https://github.com/brownan/Minecraft-Overviewer/tarball/master
-
-CentOS 5 uses an older version of Python, and Overviewer does not run out-of-the-box on CentOS. See the [[CentOS 5 Install]] guide for instructions for this system.
+See [[Installation]] for information on getting a copy of Overviewer.
 
 ## Rendering your First Map
 
-Overviewer is a command-line application, and so it needs to be run from the command line. Open a terminal window and navigate to wherever you downloaded Overviewer. For pre-compiled Windows builds, the command is `overviewer.exe`. For other systems, it's `./overviewer.py`.
+Overviewer is a command-line application, and so it needs to be run from the command line. If you installed Overviewer from a package manager, the command is `overviewer.py`. If you downloaded it manually, open a terminal window and navigate to wherever you downloaded Overviewer. For pre-compiled Windows builds, the command is `overviewer.exe`. For other systems, it's `./overviewer.py`.
 
 To generate your map, run
 
