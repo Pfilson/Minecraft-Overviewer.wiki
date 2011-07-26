@@ -1,6 +1,6 @@
 # Build Instructions
 
-These instructions are for building the C extension for Overviewer.  Building the extension is not currently required, but will be in the near future.  Also note that Windows binary kits are available in the 'Downloads' section.  These kits already contain the compiled extension.
+These instructions are for building the C extension for Overviewer. Also note that Windows binary kits are available in the 'Downloads' section.  These kits already contain the compiled extension. There are also precompiled binary packages for Debian systems. See [[Installation]] for more information.
 
 ## Windows
 
