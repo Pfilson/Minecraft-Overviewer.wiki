@@ -15,6 +15,11 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 News
 ====
 
+* August 06 2001
+
+   As an appreciation to all the hard work every contributor has made to the Overviewer project, I have created a small video showing the git commits in a visual way using gource, from the start of the project up to the 05/08/2011.
+   [[Video link|http://www.youtube.com/watch?v=x3fQkA91ywc]] --derchrisuk
+
 * July 14 2011
 
    Progress continues, possible cave/subway render mode and configurable direction (North being in any corner, upper-right, upper-left, etc) in development. Check the Issues area for more details. --KT
