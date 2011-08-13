@@ -1,6 +1,7 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world! Your map must be publicly available at the links below to remain on this list as it is semi-maintained.
 
 * [[http://overviewer.org/example/]] : small test map, regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
+* [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am. Over 200 active players. Uses Biome Tinting.
 * [[http://minecraft.epicpineapple.co.uk/skylands/]] : A render of the popular skylands map. It is currently used by a few private players.
 * [[http://minecraft.writhem.com/]] : Real world render used for developer testing and development; Unlisted Semi-Private server; usually contains most plugins that are available in the [[Available Modifications]] wiki page.
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
@@ -24,7 +25,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://ssd.servehttp.com/minecraft/map/]] : white-listed / open invite server. 180Mb world, 3 Layers, biome tinting, web-to-in-game chat, Ad Sense enables. Rotation & transportation grid views coming soon. Updated every 4 to 6 hours.
 * [[http://succexy.com/overviewer/]] : private server, ~10 active players, ~250MB world.
 * [[http://sixgun.org/map/community]] : Server of the Linux Outlaws community, world size around 250 MB with ca. 80 players - vanilla Overviewer, multiple rendermodes
-* [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am
 * [[http://mc.gnd-tech.com]] : 300MB medium size map and ~15 active players. Renders every night at 2:30am
 * [[http://scs-game.dyndns.org/overviewer]] : 500MB map on an server with ~40 white-listed players. Uses 4 layers and biome tinting. Updates every night at 5am (GMT+1, Germany)
 * [[http://minecraft.karui.fr/]] : private server, ~10 white-listed players, ~500MB world. Renders normal, night and cave every morning at 6am. PNGs are optimized using pngout and served with nginx. Full rendering takes less than an hour on AMD X6 with 8Gb RAM, but full PNG optimization takes more than 10 hours.
