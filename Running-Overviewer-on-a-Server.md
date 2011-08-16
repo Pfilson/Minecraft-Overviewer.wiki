@@ -12,12 +12,7 @@ Minecraft doesn't really like it when other programs go snooping around in a liv
 
 To get around this, you can copy your live world somewhere else, and render the copied world instead. If you're already making backups of your world, you can use the backups to make the render. Many people even use their backups to run Overviewer on a different machine than the one running the Minecraft server.
 
-There are two things to be careful about, though. The first is a file called *overviewer.dat* that Overviewer writes into the world directory on each render. The second is preserving file modification times.
-
-### Keeping *overviewer.dat*
-
-If you copy a live world every time you render, you must be careful to keep the *overviewer.dat* file, and not overwrite it, or the sign markers on the rendered map won't work right. You can do this by copying *overviewer.dat* to a safe place after each render, then copying it back before the next render.
+There used to be a few things to be careful about, but right now there's only one important thing left.
 
 ### Preserving Modification Times
-
-The other thing to be careful about is file modification times, which Overviewer uses to figure out what parts of the map need updating. If you do a straight copy, usually this will update the modification times on all the copied files, causing Overviewer to re-render the entire map. To copy files on Unix, while keeping these modification times intact, use `cp -p`. For people who render from backups, GNU `tar` automatically handles modification times correctly. If you use some other tool, you'll have to figure out how to do this yourself.
+The important thing to be careful about is file modification times, which Overviewer uses to figure out what parts of the map need updating. If you do a straight copy, usually this will update the modification times on all the copied files, causing Overviewer to re-render the entire map. To copy files on Unix, while keeping these modification times intact, use `cp -p`. For people who render from backups, GNU `tar` automatically handles modification times correctly. If you use some other tool, you'll have to figure out how to do this yourself.
