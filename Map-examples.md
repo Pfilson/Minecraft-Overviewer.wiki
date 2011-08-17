@@ -22,7 +22,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://server.minecraft.name/map/]] : Great example map, ~45000 chunks (~600MB). Takes 6h rendering on an AMD64X2 3800+ 
 * [[http://minecraft404.net/map/]]: Public Australian Server, Setup for creative play. 10-20 Active users.
 * [[http://MCearth.lawsofminecraft.com]] : 7.5 GB, Normal, Night and Cave with spawn overlay ~80 Active players a month, [[http://forum.lawsofminecraft.com/viewtopic.php?f=13&t=418]] Whitelist and BigBrother protected. Australian!
-* [[http://ssd.servehttp.com/minecraft/map/]] : white-listed / open invite server. 180Mb world, 3 Layers, biome tinting, web-to-in-game chat, Ad Sense enables. Rotation & transportation grid views coming soon. Updated every 4 to 6 hours.
+* [[http://ssd.servehttp.com/minecraft/map/]] : 16 person, Permissions enabled. 225Mb world, 9 zoom levels, biome tinting, web-to-in-game chat, Ad Sense enables. Rotation & transportation grid views coming soon. Updated every 4 to 6 hours.
 * [[http://succexy.com/overviewer/]] : private server, ~10 active players, ~250MB world.
 * [[http://sixgun.org/map/community]] : Server of the Linux Outlaws community, world size around 250 MB with ca. 80 players - vanilla Overviewer, multiple rendermodes
 * [[http://mc.gnd-tech.com]] : 300MB medium size map and ~15 active players. Renders every night at 2:30am
