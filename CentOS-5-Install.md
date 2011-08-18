@@ -1,7 +1,29 @@
 CentOS 5 requires python 2.4 in order for the package manager (yum) to function.  Here is a solution to installing python 2.6 along side it with the required libraries, PIL and NumPy.
 
-# CentOS 5 i386 (32-bit)
-1. TODO
+# CentOS 5 i386 (32-bit) - works for 64-bit as well
+1. Make sure you have a compiler installed: `yum groupinstall 'Development Tools'`
+2. Download the source for python 2.6.7 `wget http://www.python.org/ftp/python/2.6.7/Python-2.6.7.tar.bz2`
+3. Extract it `tar xjfv Python-2.6.7.tar.bz2`
+4. Change into the new source directory `cd Python-2.6.7`
+5. Configure it to coincide with system python (***EXTREMELY IMPORTANT***) ./configure --prefix=/opt
+6. Compile it and install it `make && make install`
+7. In another directory, download PIL `wget http://effbot.org/downloads/Imaging-1.1.7.tar.gz`
+8. Extract it `tar xzfv Imaging-1.1.7.tar.gz`
+9. Enter the new source directory `cd Imaging-1.1.7`
+10. Using the 2.6 binary in opt, build PIL `/opt/bin/python setup.py build_ext -i`
+11. Test it too (optional but recommended) `/opt/bin/python selftest.py`
+12. Copy over the libraries so you can compile OverViewer `/usr/local/src/Imaging-1.1.7/libImaging/* /opt/include/python2.6/`
+13. Install PIL `/opt/bin/python setup.py install`
+14. In another directory, download the source for numpy `svn co http://svn.scipy.org/svn/numpy/trunk numpy`
+15. Change directories to the source `cd numpy/`
+16. Using the 2.6 binary build numpy `/opt/bin/python setup.py build`
+17. And install it `/opt/bin/python setup.py install`
+18. In another directory, download Overviewer `git clone git://github.com/brownan/Minecraft-Overviewer.git`
+19. Change to that directory `cd Minecraft-Overviewer/`
+20. Replace the first line of overviewer.py with: `#!/usr/bin/env python26`
+21. Copy terrain.png to your Minecraft-Overviewer directory
+22. Compile the c module for overviewer, again with 2.6 binary `/opt/bin/python setup.py build`
+23. Make sure your server isn't running and enjoy `./overviewer.py ../$WORLDFOLDER $DESTFOLDER`
 
 # CentOS 5 x86_64 (64-bit)
 1. Follow the instructions on this page on installing Python 2.6: [Python 2.6 on Centos 5.x](http://ben.timby.com/?p=123)
