@@ -2,14 +2,20 @@ This is a page to list ideas for changes we want to make to Overviewer, but may 
 
 Note: Breaking backwards compatibility means that existing maps will not look the same as newer maps.  For small worlds, this shouldn't be a problem, since the time to re-render and entire map will be small.  However, for larger maps, the time to re-render may be prohibitively long.
 
-(Discussion originally spawned from [Issue #242](https://github.com/brownan/Minecraft-Overviewer/issues/issue/242/), which lead to the DTT overhaul.)
+## Overviewer GUI
+A GUI would be nice for those less ~~enlightened~~ CLI-capable, or on Windows. There is/was a wxWidgets mockup done by agrif but the current status is unknown. Ideally any implementation of this would be cross-platform compatible.
 
-## Get `python setup.py install` working
-This would involve putting all the free-floating python files into a python package, and moving the front-end code out of `gmap.py` and into its own script (like `overviewer.py` or something). This is a minor feature, but a large code rearrangement, so this might not get done anyway. -- agrif
+## Multi-world support
+Probably better called "multi region-set support", we need to support related region file sets (like overworld + nether + new sky dimension), ideally with some way to switch between the related areas in javascript (i.e. clicking a portal in overworld takes you to corresponding location in Nether).
 
-## Add Orientation options for rendering
-If you're going to be looking at invalidating previous caches, it may be worth while to add the option to choose a map orientation. [Issue #48](https://github.com/brownan/Minecraft-Overviewer/issues/issue/48) Feel free to ignore since I'm not contributing code.
---Contre
+## Distributed/Mutli-node/clustered rendering
+For those with very large maps, or someone looking to setup a general map rendering service, it would be very cool to be able to distribute the rendering work load to multi machines. This could tie into the continuous update/render idea below.
+
+## Continuous Update/Render
+Running Overviewer every time you want to update can run into interesting issues with large worlds (or small worlds on low-power machines) where you are doing a lot of work checking unchanged tiles just to get through a partial render. One way to solve this would be to do continuous rendering, where Overviewer would render all the initial tiles, then recieve only a list of regions that change as they change (either via a Bukkit plugin, or some other mechanism) to eliminate the overhead of Overviewer scanning for changes itself. There was some initial work to this end done by MrSheen here: https://github.com/mrsheen/Minecraft-Overviewer-Mega but this is fairly old.
+
+## (Better) Plugin Support
+Making additions to Overviewer is fairly awkward currently, it would be nice to streamline this for the end users. Note that there are a couple of different areas plugins could affect and a good plugin support system should account for these. Such as a pure JS plugin that only affects rendered maps, a plugin that has both Python and JS components and so needs to hook into overviewer_core, possibly a plugin that adds a completely new rendermode?
 
 ## Speed improvements
 We should strive to make overviewer as fast as possible.  Pigmap produces very similar output, but runs much quicker.  We should try to achieve pigmap-like speeds (even if this means re-writing some code in C/C++)
