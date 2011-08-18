@@ -1,6 +1,23 @@
-CentOS 5 requires python 2.4 in order for the package manager (yum) to function.  Here is a solution to installing python 2.6 along side it with the required libraries, PIL and NumPy.
+CentOS 5.x comes installed with (and requires) Python 2.4 for important system software (like Yum (the package manager)) to function. You can follow these steps to install Python2.6 along-side the normal Python 2.4 installation without endangering the stability of your system.
 
-# CentOS 5 i386 (32-bit) - works for 64-bit as well
+# Easy install method with the EPEL repo
+Note that for commands, "#" means to run as root (or via sudo), and "$" means run as a regular user.
+
+1. Install the [EPEL repo](http://fedoraproject.org/wiki/EPEL). Go to step #2 if you already have the EPEL repo installed.
+  1. `$ wget http://download.fedoraproject.org/pub/epel/5/i386/epel-release-5-4.noarch.rpm`
+  2. `# rpm -Uhv epel-release-5-4.noarch.rpm`
+2. Install the python26 packages and build dependancies
+  1. `# yum groupinstall -y 'Development Tools'`
+  2. `# yum install -y python26{,-imaging,-numpy}{,-devel}`
+3. Install and setup Overviewer
+  1. `$ git clone git://github.com/brownan/Minecraft-Overviewer.git`
+  2. `$ cd Minecraft-Overviewer`
+  3. `$ python26 setup.py build`
+  4. Change the first line of overviewer.py from `#!/usr/bin/env python` to `#!/usr/bin/env python26` so that the Python 2.6 interpreter is used instead of the default 2.4
+4. Run Overviewer
+  1. `$ ./overviewer.py path/to/world/ path/to/output/` or `$ python26 path/to/overviewer.py path/to/world/ path/to/output/`
+
+# Installation from source (YOU PROBABLY DON'T WANT THIS)
 1. Make sure you have a compiler installed: `yum groupinstall 'Development Tools'`
 2. Download the source for python 2.6.7 `wget http://www.python.org/ftp/python/2.6.7/Python-2.6.7.tar.bz2`
 3. Extract it `tar xjfv Python-2.6.7.tar.bz2`
@@ -25,35 +42,13 @@ CentOS 5 requires python 2.4 in order for the package manager (yum) to function.
 22. Compile the c module for overviewer, again with 2.6 binary `/opt/bin/python setup.py build`
 23. Make sure your server isn't running and enjoy `./overviewer.py ../$WORLDFOLDER $DESTFOLDER`
 
-# CentOS 5 x86_64 (64-bit)
-1. Follow the instructions on this page on installing Python 2.6: [Python 2.6 on Centos 5.x](http://ben.timby.com/?p=123)
-1. Install the following packages: `yum install python26-imaging python26-devel`
-1. Make sure you have a compiler installed: `yum groupinstall 'Development Tools'`
-1. Download NumPy source: `svn co http://svn.scipy.org/svn/numpy/trunk numpy`
-1. Enter the numpy folder: `cd numpy`
-1. Build numpy: `python26 setup.py build`
-1. Install numpy: `python26 setup.py install`
-1. Replace the first line of overviewer.py with: `#!/usr/bin/env python26`
-
-## Avoid compiling
-I have not tried this myself, but if you want to avoid compiling numpy yourself, there is an rpm that I have found:
-
-1. `wget http://download.opensuse.org/repositories/home:/ashigabou/CentOS_5/x86_64/python-numpy-1.2.0-1.4.x86_64.rpm`
-1. `rpm -ivh python-numpy-1.2.0-1.4.x86_64.rpm`
-
-# Compiling the C Extension (required)
-1. Install the following packages: `yum install python26-imaging-devel`
-1. Copy the Imaging headers into the python2.6 include folder: `cp /usr/include/python2.6/Imaging/* /usr/include/python2.6/`
-1. Build the modules: `python26 setup.py build`
-
 # Problems and Solutions
 * **I receive `OSError: [Errno 13] Permission denied` error when I run Overviewer!**
     * Run this `ls -l /dev/ | grep shm`
     * If you see `drwxr-xr-x` instead of `drwxrwxrwx` then you have two options.
         1. Run overviewer as a single process with `-p 1`, or
         1. Have your server administrator [update the fstab](http://stackoverflow.com/questions/2009278/python-multiprocessing-permission-denied).
+* **Overviewer reports a syntax error**
+    * Make sure you're using the right version of python.  Specifically, either follow step #3.4 or #20 above ("Replace the first line of overviewer.py..."), or make sure that you're using "python26 overviewer.py ..." and _not _"python overviewer.py ..."
 * **I have other issues**
     * Every other issue that I've come across is mentioned in the documentation in README.rst
-
-* **Overviewer reports a syntax error**
-    * Make sure you're using the right version of python.  Specifically, either follow step #8 above ("Replace the first line of overviewer.py..."), or make sure that you're using "python26 overviewer.py ..." and _not _"python overviewer.py ..."
