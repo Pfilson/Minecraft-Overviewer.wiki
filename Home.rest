@@ -15,6 +15,10 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 News
 ====
 
+* August 18 2011
+
+   The Configurable North feature has now been merged into master!   --eminence
+
 * August 06 2011
 
    As an appreciation to all the hard work every contributor has made to the Overviewer project, I have created a small video showing the git commits in a visual way using gource, from the start of the project up to the 05/08/2011.
