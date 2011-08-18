@@ -8,3 +8,4 @@ Listing ideas here that have been brought up and generally agreed with, but not 
 - Nether dimension rendering. There has been at least one implementation of this but it was never merged in. This should probably wait for multi-world support though.
 - Optimize tile `stat()` calls. If `/1/2/` doesn't exist, we already know `1/2/3/4.jpg` doesn't exist, so we shouldn't be `stat()`ing both.
 - Improve region scanning performance.
+- Support variable block sizes.
