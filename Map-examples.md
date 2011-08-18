@@ -1,5 +1,6 @@
 Feel free to edit this page and put a link to your publicly available Minecraft world! Your map must be publicly available at the links below to remain on this list as it is semi-maintained.
 
+* [[http://mc.watters.ws/map/]] : Small private server map.
 * [[http://overviewer.org/example/]] : small test map, regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
 * [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am. Over 200 active players. Uses Biome Tinting.
 * [[http://minecraft.epicpineapple.co.uk/skylands/]] : A render of the popular skylands map. It is currently used by a few private players.
