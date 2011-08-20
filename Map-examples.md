@@ -3,7 +3,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://mc.watters.ws/map/]] : Small private server map.
 * [[http://overviewer.org/example/]] : small test map, regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
 * [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am. Over 200 active players. Uses Biome Tinting.
-* [[http://minecraft.epicpineapple.co.uk/skylands/]] : A render of the popular skylands map. It is currently used by a few private players.
+
 * [[http://minecraft.writhem.com/]] : Real world render used for developer testing and development; Unlisted Semi-Private server; usually contains most plugins that are available in the [[Available Modifications]] wiki page.
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
 * [[http://server.minecraftaddicts.com/map]] : 250+ World Map using a custom hide sign script, Cache takes 2 hours to render on an Intel Atom 1.6, 2gb ram. Very acceptable. [[http://www.minecraftaddicts.com]]
