@@ -12,6 +12,9 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 
 [[Available Modifications]] - Addons, mods and scripts that can enhance the power of Overviewer's output.
 
+[[Known Issues]] - Known Issues with Minecraft Overviewer
+
+
 Frequently Asked Questions
 =====================
 * **The full map doesn't display even when fully zoomed out!** Are you using the `-z` or `--zoom` option on your commandline or in settings.py? If so, try removing it, or increasing the value you set. It's quite likely you don't need it at all.
