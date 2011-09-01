@@ -1,6 +1,6 @@
+# Please! Leave the exmaple map (the test map of Overviewer) in the first line. Thanks!
 Feel free to edit this page and put a link to your publicly available Minecraft world! Your map must be publicly available at the links below to remain on this list as it is semi-maintained.
 
-* [[http://mc.watters.ws/map/]] : Small private server map.
 * [[http://overviewer.org/example/]] : small test map, regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
 * [[http://meincraft.eu/map]] : Very huge map (over 3gb), renders every night at 4am. Over 200 active players. Uses Biome Tinting.
 
@@ -33,3 +33,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://www.fuyuri.com/map.php]] : Public server. About 5 hours to complete a render from scratch, 20 minutes for update (night and lighting). Uses browman's default overviewer with custom player markers, and a few personal tweaks. World is ~1.3 GB. Output is ~130GB (JPG). Updated every 2 hours.
 * [[http://minecraft.nenesse.net]] : Private server. Uses browman's default overviewer with Biome and mods: Sundial, McWeather, Online Player, ChatterCraft and Waypoints. Small map with 3 players, Updated every 2 days.
 * [[http://minemap.ceriselight.de]] : Small private server map, updated every night. Lighting, night and cave mode with biomes.
+* [[http://mc.watters.ws/map/]] : Small private server map.
