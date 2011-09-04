@@ -5,6 +5,8 @@ Note: Breaking backwards compatibility means that existing maps will not look th
 ## Overviewer GUI
 A GUI would be nice for those less ~~enlightened~~ CLI-capable, or on Windows. There is/was a wxWidgets mockup done by agrif but the current status is unknown. Ideally any implementation of this would be cross-platform compatible.
 
+eminence is also working on a QT version.  It is functional, but missing some feature. 
+
 ## Multi-world support
 Probably better called "multi region-set support", we need to support related region file sets (like overworld + nether + new sky dimension), ideally with some way to switch between the related areas in javascript (i.e. clicking a portal in overworld takes you to corresponding location in Nether).
 
