@@ -9,7 +9,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://server.minecraftaddicts.com/map]] : 250+ World Map using a custom hide sign script, Cache takes 2 hours to render on an Intel Atom 1.6, 2gb ram. Very acceptable. [[http://www.minecraftaddicts.com]]
 * [[http://map.smp.em32.net/map/index.html]] : Map from a semi-private SMP server, World is approx 84000 chunks.  There are about 36000 rendered tiles (totaling about 3gigs).  Cloudfront hosted
 * [[TheDailyAutist|http://thedailyautist.com/map/]] : ~3.1K regions/~2M chunks (~9GB). Tiles use ~96GB for lighting + night rendermodes. Incremental updates take ~6 hours.
-* [[http://minecraft.novylen.net/map]] : about 700,000 chunks at the time of writing [Feb 1 2011],  Incremental updates every three hours take about an hour to 90 minutes.  --rbos
+* [[http://minecraft.novylen.net/map]] : server map about 8GiB, Overviewer map 18GiB at the time of writing [Sep. 6 2011],  Incremental updates once daily takes about two hours.  --rbos
 * [[http://mortalpowers.com/minemapi/]] : Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
 * [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
 * [[http://maps.mcau.org]] : A number of renders of various worlds, using different code-bases.
