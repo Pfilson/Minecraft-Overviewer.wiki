@@ -26,7 +26,7 @@ relationships. Right now, it looks something like this:
  * normal
    * lighting
      * night
-   * cave
+     * cave
  * overlay
    * spawn
    * mineral
@@ -71,6 +71,7 @@ you want. For example:
 custom_rendermodes = {
     'cave-lighting': {
         'parent': 'cave',
+        'label': 'Lit Cave',
         'description': 'cave mode, with lighting',
         'options': {
             'depth_tinting': False,
@@ -84,7 +85,8 @@ rendermode = ['cave', 'cave-lighting']
 
 Each entry in `custom_rendermodes` starts with the mode name, and is
 followed by a dictionary of mode information, such as the parent mode
-and description (for your reference), as well as the options to apply.
+and description (for your reference), a label for use on the map, as
+well as the options to apply.
 
 Every custom rendermode you define is on exactly equal footing with
 the built-in modes: you can put them in the `rendermode` list to
@@ -148,6 +150,7 @@ rendermode = ['lighting', 'subway-cave', 'subway-overlay']
 
 custom_rendermodes = {
     'subway-cave' : {'parent' : 'cave', 
+                     'label' : 'Subway',
                      'description' : 'a subway map, based on the cave rendermode',
                      'options' : {
                          'depth_tinting' : False,
@@ -158,6 +161,7 @@ custom_rendermodes = {
                      }
     },
     'subway-overlay' : {'parent' : 'mineral',
+                        'label' : 'Subway Overlay',
                         'description' : 'an overlay showing the location of minecart tracks',
                         'options' : {'minerals' : [
                             (27, (255, 234, 0)),
