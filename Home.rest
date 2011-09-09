@@ -25,6 +25,10 @@ Frequently Asked Questions
 News
 ====
 
+* September 9 2011
+
+   Rendermode options (including the mineral overlay, height fading, and some other neat things) has been merged into master! See the documentation section for details. --agrif
+
 * August 18 2011
 
    The Configurable North feature has now been merged into master!   --eminence
