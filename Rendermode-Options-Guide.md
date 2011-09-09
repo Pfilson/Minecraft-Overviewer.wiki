@@ -1,5 +1,4 @@
-(*currently, rendermode options are only supported in agrif's
-[rendermode-options][] branch*)
+(*as of September 9, 2011, rendermode-options is available in the main Overviewer versions*)
 
  [rendermode-options]: https://github.com/agrif/Minecraft-Overviewer/tree/rendermode-options
 
