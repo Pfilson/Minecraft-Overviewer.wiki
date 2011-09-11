@@ -34,4 +34,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://minecraft.nenesse.net]] : Private server. Uses browman's default overviewer with Biome and mods: Sundial, McWeather, Online Player, ChatterCraft and Waypoints. Small map with 3 players, Updated every 2 days.
 * [[http://minemap.ceriselight.de]] : Small private server map, updated every night. Lighting, night and cave mode with biomes.
 * [[http://mc.watters.ws/map/]] : Small private server map.
-* [[http://minecraft.ducksoupgaming.com/map]] : Public white-listed server. Very large 1.2GB map which is re-rendered every night. Map combines 2 separate (creative/survival) worlds into one interface via use of overlays.
+* [[http://minecraft.ducksoupgaming.com/map]] : Public white-listed server. Very large 1.2GB map which is re-rendered every night. Map combines 2 separate (creative/survival) worlds into one interface via use of layers.
