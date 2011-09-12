@@ -26,6 +26,9 @@ Listed below are modifications that advanced users may chose to impliment into t
 **Menus** [[http://code.google.com/p/overviewer-menus/]] - Allows other addon developers to create simple menus.
 
 ***
+**WarpMarkers** [[http://dev.bukkit.org/server-mods/warpmarkers/]] [[https://github.com/deadcyclo/WarpMarkers]] - Shows /warp-points from Essentials on the map. Includes created by, time, last used by and time. Also shows /warp-points alerts (created, deleted, used).
+
+***
 **Online Players**
 Add a list of clickable links that displays players online. Updated for build June20th build.
 
