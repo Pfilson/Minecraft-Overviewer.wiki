@@ -35,3 +35,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://minemap.ceriselight.de]] : Small private server map, updated every night. Lighting, night and cave mode with biomes.
 * [[http://mc.watters.ws/map/]] : Small private server map.
 * [[http://minecraft.ducksoupgaming.com/map]] : Public white-listed server. Very large 1.4GB map which is updated every night. Map combines 2 separate (creative/survival) worlds into one interface via use of layers.
+* [[http://mc.minecraftstuff.net]] : Runs ChatterCraft and [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/). Map size: 3.2 GB, world size 462M. 
