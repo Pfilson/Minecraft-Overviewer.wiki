@@ -26,6 +26,8 @@ Listed below are modifications that advanced users may chose to impliment into t
 **Menus** [[http://code.google.com/p/overviewer-menus/]] - Allows other addon developers to create simple menus.
 
 ***
+![WarpMarkers](http://i.imgur.com/QVm3D.png)
+
 **WarpMarkers** [[http://dev.bukkit.org/server-mods/warpmarkers/]] [[https://github.com/deadcyclo/WarpMarkers]] - Shows /warp-points from Essentials on the map. Includes created by, time, last used by and time. Also shows /warp-points alerts (created, deleted, used).
 
 ***
