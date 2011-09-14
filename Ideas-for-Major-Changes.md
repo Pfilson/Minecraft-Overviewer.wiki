@@ -28,3 +28,7 @@ One idea for this is to reduce (or provide an option to reduce) the detail of th
 Or the ability to specify a maximum and a minimum zoom level. Then like chunklist you can render updates for a specific zoom level. -- BarryCarlyon
 
 How about GPGPU using pyCUDA? You could move all the worker processes to the GPU which has far more cores than a CPU does. It would at least speed up the process on nvidia graphics cards. -- CounterPillow
+
+## Default Biome Colors based on Texture Pack
+
+Right now the default (no biome info) colors for grass, leaves, etc. are hardcoded, which doesn't look quite right when using a texture pack. Getting this info from grasscolor.png (etc.) would prevent this, but break the current map colors. Also, generic .zip texture pack support would be nice. -- agrif
