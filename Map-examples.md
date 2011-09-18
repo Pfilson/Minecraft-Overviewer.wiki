@@ -1,4 +1,4 @@
-# Please! Leave the exmaple map (the test map of Overviewer) in the first line. Thanks!
+## Please! Leave the exmaple map (the test map of Overviewer) in the first line. Thanks!
 Feel free to edit this page and put a link to your publicly available Minecraft world! Your map must be publicly available at the links below to remain on this list as it is semi-maintained.
 
 * [[http://overviewer.org/example/]] : small test map, regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
