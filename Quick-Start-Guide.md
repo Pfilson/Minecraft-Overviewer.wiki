@@ -43,6 +43,8 @@ You can also specify multiple rendermodes at once, and Overviewer will render th
 
 Minecraft Overviewer has support for using the biome info from the [Minecraft Biome Extractor][]. If you run the biome extractor on your world, during the next run Overviewer will automatically recognize the biome info and use it to colorize your grass and leaves appropriately. This will only appear on updated chunks, though; to colorize the entire world you will need to rerender from scratch by deleting the old render.
 
--Note: If you are using a custom terrian.png the biome information will not be applied if the grass texture is not gray-scale. It will instead simply use the grass texture as presented in the terrian.png file. (Only applies to top of grass, the sides of grass blocks do not get biome information applied)
+**Note**: as of Minecraft 1.8, you currently need to use a patched Biome Extractor that can be found [here][biome-1.8], or [here on GitHub][biome-github].
 
  [Minecraft Biome Extractor]: http://www.minecraftforum.net/viewtopic.php?f=25&t=80902
+ [biome-1.8]: http://www.minecraftforum.net/topic/76063-minecraft-biome-extractor-add-biome-support-to-your-mapper/page__st__140__gopid__8431028#entry8431028
+ [biome-github]: https://github.com/overviewer/minecraft-biome-extractor
