@@ -4,7 +4,7 @@ If you are a new to Minecraft Overviewer, please see the [[Quick Start Guide]] i
 
 (For a *much* more detailed list, with every commit, see [here][commits].)
 
- [commits]: https://github.com/brownan/Minecraft-Overviewer/compare/4aa7ff...e5660b
+ [commits]: https://github.com/overviewer/Minecraft-Overviewer/compare/4aa7ff...e5660b
 
 ## Using *overviewer.py*
 

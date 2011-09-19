@@ -10,7 +10,7 @@ Note that for commands, "#" means to run as root (or via sudo), and "$" means ru
   1. `# yum groupinstall -y 'Development Tools'`
   2. `# yum install -y python26{,-imaging,-numpy}{,-devel}`
 3. Install and setup Overviewer
-  1. `$ git clone git://github.com/brownan/Minecraft-Overviewer.git`
+  1. `$ git clone git://github.com/overviewer/Minecraft-Overviewer.git`
   2. `$ cd Minecraft-Overviewer`
   3. `$ python26 setup.py build`
   4. Change the first line of overviewer.py from `#!/usr/bin/env python` to `#!/usr/bin/env python26` so that the Python 2.6 interpreter is used instead of the default 2.4
@@ -35,7 +35,7 @@ Note that for commands, "#" means to run as root (or via sudo), and "$" means ru
 15. Change directories to the source `cd numpy/`
 16. Using the 2.6 binary build numpy `/opt/bin/python setup.py build`
 17. And install it `/opt/bin/python setup.py install`
-18. In another directory, download Overviewer `git clone git://github.com/brownan/Minecraft-Overviewer.git`
+18. In another directory, download Overviewer `git clone git://github.com/overviewer/Minecraft-Overviewer.git`
 19. Change to that directory `cd Minecraft-Overviewer/`
 20. Replace the first line of overviewer.py with: `#!/usr/bin/env python26`
 21. Copy terrain.png to your Minecraft-Overviewer directory
