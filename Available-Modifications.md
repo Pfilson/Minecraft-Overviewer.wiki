@@ -7,18 +7,18 @@ Listed below are modifications that advanced users may chose to impliment into t
 ***
 ![mapmarkers](http://i.imgur.com/k9SVF.jpg)
 
-**PlayerMarkers** [[https://github.com/pironic/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers]] - A bukkit plugin and overviewer javascript file to show ingame player positions live on the rendered Overviewer map. 
+**PlayerMarkers** [[https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers]] - A bukkit plugin and overviewer javascript file to show ingame player positions live on the rendered Overviewer map. 
 
 **Player Avatars** [[https://github.com/ethzero/Minecraft-Overviewer-Addons/tree/master/Player-Avatar]] - PlayerMarkers actually uses this php script, if you would like to host your own copy instead of relying on the built in host that comes with PlayerMarkers, then use this script.
 ***
 ![WG2OvR](http://i.imgur.com/DLD8W.jpg)
 
-**WorldGuard2OverviewerRegion** [[https://github.com/pironic/Minecraft-Overviewer-Addons/tree/master/WG2OvR]] - This php script takes the regions defined in WorldGuard, and outputs them in isometric cubes on your overviewer map.
+**WorldGuard2OverviewerRegion** [[https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/WG2OvR]] - This php script takes the regions defined in WorldGuard, and outputs them in isometric cubes on your overviewer map.
 
 ***
 ![MCWeather](http://i.imgur.com/z1KMh.jpg)
 
-**MCWeather** [[https://github.com/pironic/Minecraft-Overviewer-Addons/tree/master/mcweather]] - Add a current weather and forecast icon to your Overviewer map.
+**MCWeather** [[https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/mcweather]] - Add a current weather and forecast icon to your Overviewer map.
 
 ***
 ![Menus](http://i.imgur.com/QvPRp.png)
