@@ -10,3 +10,4 @@
 
 * [[Running Overviewer on a Server]] -- information on running on a server
 
+* [[Missing terrain.png]] -- What to do about a missing terrain.png file
