@@ -6,6 +6,8 @@ Overviewer uses the *terrain.png* file that comes with the Minecraft client to r
 
 Overviewer has full support for texture packs, so if you want to, you can download the *terrain.png* from your favorite texture pack and use that instead.
 
+See [[Missing terrain.png]] for more detailed information.
+
 ## Running Overviewer on a Live Map
 
 Minecraft doesn't really like it when other programs go snooping around in a live world, so running Overviewer on a live world usually creates a few errors, usually "corrupt chunk" errors. You *can* do this, but it's not a supported way of running Overviewer.
