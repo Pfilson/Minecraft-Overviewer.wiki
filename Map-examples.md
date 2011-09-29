@@ -26,4 +26,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://minecraft.ducksoupgaming.com/map]] : Public white-listed server. Very large 1.4GB map which is updated every night. Map combines 2 separate (creative/survival) worlds into one interface via use of layers.
 * [[http://mc.minecraftstuff.net]] : Runs ChatterCraft and [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/). Map size: 3.2 GB, world size 462M. 
 
-* [[http://creepandpeep.net/minecraft]] : Currently a small map (~50 MB) hosted on a VPS.  Day, night and cave maps are automatically updated every morning from the latest backup from commercial hosted minecraft server.  Link to latest map download on the page.
+* [[http://creepandpeep.net/minecraft]] : Currently a small map (~50 MB) hosted on a VPS.  Day, night and cave maps are automatically updated every morning from the latest backup ftp'd down from the commercial hosted minecraft server.  Link to latest map download on the page.
