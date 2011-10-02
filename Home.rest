@@ -2,6 +2,8 @@
 Minecraft Overviewer Wiki
 ===================
 
+**NEW!** Work-in-progress documentation site is up at http://docs.overviewer.org! The tentative plan is to move all documentation from this wiki to the new docs site. Doc sources are available in the docs/ subdirectory of this repository.
+
 Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channels=overviewer]]!
 
 [[Map Examples]] - Post links to your rendered maps here!
