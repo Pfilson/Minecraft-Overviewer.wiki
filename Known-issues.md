@@ -1,36 +1,8 @@
 * If you find any new issues, feel free to [open a ticket](https://github.com/overviewer/Minecraft-Overviewer/issues).
 
-## Current Blocks not being rendered
+## Current Blocks not being rendered (in most recent dev branch: currently 19prep)
 
 **block id | block name | [exmaple](http://overviewer.org/example/) location**
-
-33 | piston off, east | -311, 104 (not rendered during Night)
-
-33 | piston off, down | -311, 114 (not rendered during Night)
-
-33 | sticky piston off, up | -318, 112 (not rendered during Night)
-
-33 | stick piston on, down | -321, 115 (not rendered during Night)
-
-97:1 | silverfish stone | -279, 47
-
-97:2 | silverfish cobble | -279, 49
-
-97:3 | silverfish stone brick | -279, 51
-
-110 | mycelium | -287, 40
-
-111:1 | lilly pad | -280, 119 (i think @pironic ephed up the orientation on one of these)
-
-111:2 | lilly pad | -279, 118
-
-111:3 | lilly pad | -278, 119
-
-111:4 | lilly pad | -280, 120
-
-112 | nether brick | -290, 44
-
-113 | nether fence | -303, 143 (lots in area around here) & -303, 34 
 
 114 | nether stair north | -280, 130
 
@@ -43,5 +15,19 @@
 114 | nether stair stacked | -313, 127
 
 115 | nether wart | -290, 42
+
+116 | enchanting table | 
+
+117 | brewing stand | 
+
+118 | cauldron | 
+
+119 | ender-goo. portal surface? | 
+
+120:0 | crystal | 
+
+120:1 | broken crystal | -281, 44
+
+321:x | paintings | -293, 25 (entities, not blocks... discussion about rendering these?)
 
 354 | cake | -305, 68 (currently rendered as uneaten)
