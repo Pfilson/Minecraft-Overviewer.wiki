@@ -2,13 +2,13 @@
 Minecraft Overviewer Wiki
 ===================
 
-**NEW!** Work-in-progress documentation site is up at http://docs.overviewer.org! The tentative plan is to move all documentation from this wiki to the new docs site. Doc sources are available in the docs/ subdirectory of this repository.
+Documentation site is up at http://docs.overviewer.org!
+
+Doc sources are available in the docs/ subdirectory of the repository.
 
 Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channels=overviewer]]!
 
 [[Map Examples]] - Post links to your rendered maps here!
-
-[[Documentation]] - How to run, use, customize, and extend Minecraft Overviewer (under development)
 
 [[Ideas for Major Changes]] - Discussion on major and possibly cache-breaking changes that are wanted.
 
@@ -16,16 +16,18 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 
 [[Known Issues]] - Known Issues with Minecraft Overviewer
 
+[[TODO List]] - A perhaps outdated list of things we want to do
+
 
 Frequently Asked Questions
 =====================
-* **The full map doesn't display even when fully zoomed out!** Are you using the `-z` or `--zoom` option on your commandline or in settings.py? If so, try removing it, or increasing the value you set. It's quite likely you don't need it at all.
-* **You've added a few feature, but it's not showing up on my map!** Some new features will only show up in newly-rendered areas. Use the `--forcerender` option to update the entire map.
-* **How do I use this on CentOS 5?** CentOS 5 may require Python 2.4, but using the [[CentOS-5-Install]] guide, you can install Python 2.6 along side it.
-* **The background color of the map is black, and I don't like it!** You can change this by using the `--bg-color` command line option, or `bg_color` in settings.py. See the README for more details.
+See http://docs.overviewer.org/en/latest/faq/
 
 News
 ====
+* October 28 2011
+
+   New documentation site is ready for the primary focus at http://docs.overviewer.org/en/latest/
 
 * September 9 2011
 

@@ -1,4 +1,8 @@
-*Under construction.  Please help us improve our documentation!*
+All documentation has been migrated to http://docs.overviewer.org/en/latest/
+
+All documentation from this wiki has been replicated there.
+
+You can still contribute by checking out the repository and editing the docs/ directory!
 
 * Guides
   * [[Quick Start Guide]] -- helpful guide for new users
