@@ -25,5 +25,5 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://minecraft.nenesse.net]] : Private server. Uses browman's default overviewer with Biome and mods: Sundial, McWeather, Online Player, ChatterCraft and Waypoints. Small map with 3 players, Updated every 2 days.
 * [[http://mc.watters.ws/map/]] : Small private server map.
 * [[http://mc.minecraftstuff.net]] : Runs ChatterCraft and [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/). Map size: 3.2 GB, world size 462M. 
-
 * [[http://creepandpeep.net/minecraft]] : Currently a small map (~50 MB) hosted on a VPS.  Day, night and cave maps are automatically updated every morning from the latest backup ftp'd down from the commercial hosted minecraft server.  Link to latest map download on the page.
+* [[http://http://maps.smoothoctopus.com]] : Small private server
