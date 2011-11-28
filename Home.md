@@ -10,13 +10,13 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 
 [[Map Examples]] - Post links to your rendered maps here!
 
-[[Ideas for Major Changes]] - Discussion on major and possibly cache-breaking changes that are wanted.
-
 [[Available Modifications]] - Addons, mods and scripts that can enhance the power of Overviewer's output.
 
 [[Known Issues]] - Known Issues with Minecraft Overviewer
 
-[[TODO List]] - A perhaps outdated list of things we want to do
+[[TODO List]] - Things that we have decided we want to do but haven't done yet
+
+[[Ideas for Major Changes]] - Discussion on major and possibly backwards-incompatible changes that are wanted.
 
 
 Frequently Asked Questions
