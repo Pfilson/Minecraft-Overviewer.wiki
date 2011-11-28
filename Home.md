@@ -25,6 +25,10 @@ See http://docs.overviewer.org/en/latest/faq/
 
 News
 ====
+* Nov 26 2011
+
+   New Chunk-scanning branch has been merged. This should vastly improve the performance of incremental renders with only a minor increase in memory usage. As always, report bugs to the issue tracker if I broke anything. -brownan
+
 * October 28 2011
 
    New documentation site is ready for the primary focus at http://docs.overviewer.org/en/latest/
