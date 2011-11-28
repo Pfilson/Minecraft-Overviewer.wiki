@@ -12,6 +12,8 @@ Listing ideas here that have been brought up and generally agreed with, but not 
 - Move zoom level storage into the persistent storage (overviewer.dat), parsing it from overviewerConfig.js is somewhat silly.
 - Reconsider the `--skip-js` option, ensure it is properly addressing the use-cases it is intended for.
 - Fix region coord/name caching. Regions (or just their addresses) are possibly getting cached twiced.
+- Add in an ETA for tile rendering. Now that the chunk scanning is merged, this should be possible.
+- Re-factor log messages a bit: Commented log lines should be un-commented at a lower log level such that they require -vv to be seen. Also: possibly rename "DEBUG" to "VERBOSE" in log output. Update docs for --verbose to say what to expect with one -v, with two -v's.
 
 ## Long term tasks / vague goals
 - Refactor/clean-up old overviewer code. The python code has grown very organically and is quite messy now. It would be nice to get it cleaned up (and better documented).
