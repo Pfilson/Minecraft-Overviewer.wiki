@@ -2,7 +2,7 @@ Listing ideas here that have been brought up and generally agreed with, but not 
 
 ## Efficiency Improvements
 - Scan for inner-tiles to render with os.walk() instead of iterate_base4(). This will avoid checking tiles that don't and shouldn't exist.
-- Save a "last rendered time" timestamp in overviewer.dat. This will allow us to determine which render-tiles need rendering without actually checking each tile's mtime on disk. It will also allow us to determine which inner-tiles need rendering with a single mtime on each tile (instead of checking each tile and its 4 children)
+- Save a "last rendered time" timestamp in overviewer.dat. This will allow us to determine which render-tiles need rendering without actually checking each tile's mtime on disk. It will also allow us to determine which inner-tiles need rendering with a single mtime on each tile (instead of checking each tile and its 4 children) (Additional idea: instead of storing the current timestamp, store the max over all chunk mtimes)
 - Related to above: save in overviewer.dat a flag to determine if a render was interrupted. If a scan was determined to be interrupted, it should scan all inner-tiles for tiles to update. Otherwise, we can optimize and only render inner-tiles that have descendant render-tiles that were updated that render; skipping having to check each inner-tile's mtime and determining if it should be rendered.
 - Optimize tile `stat()` calls. If `/1/2/` doesn't exist, we already know `1/2/3/4.jpg` doesn't exist, so we shouldn't be `stat()`ing both.
 - Improve POI handling
