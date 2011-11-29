@@ -9,6 +9,7 @@ Listing ideas here that have been brought up and generally agreed with, but not 
 
 ## Low priority tasks
 - Re-factor overviewer.dat to use JSON instead of pickle.
+- Re-factor overviewerConfig.js to be not a template in web-assets but a generated file. Along with that, a configuration directive can specify or override values in the generated overviewerConfig.js
 - Move zoom level storage into the persistent storage (overviewer.dat), parsing it from overviewerConfig.js is somewhat silly.
 - Reconsider the `--skip-js` option, ensure it is properly addressing the use-cases it is intended for.
 - Fix region coord/name caching. Regions (or just their addresses) are possibly getting cached twiced.
