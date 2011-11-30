@@ -6,6 +6,7 @@ Listing ideas here that have been brought up and generally agreed with, but not 
 - Related to above: save in overviewer.dat a flag to determine if a render was interrupted. If a scan was determined to be interrupted, it should scan all inner-tiles for tiles to update. Otherwise, we can optimize and only render inner-tiles that have descendant render-tiles that were updated that render; skipping having to check each inner-tile's mtime and determining if it should be rendered.
 - Optimize tile `stat()` calls. If `/1/2/` doesn't exist, we already know `1/2/3/4.jpg` doesn't exist, so we shouldn't be `stat()`ing both.
 - Improve POI handling
+- Render tiles by doing a post-order traversal of the dirtytiles tree. This probably won't help speed much for the normal non-interrupted case, but if it has to check mtimes of every tile, this will ensure each tile only gets checked once, saving mtime calls. This is also a more useful traversal order since users can see more of the tree during a render. It also unifies the way render and inner tiles are rendered in the main rendering loop, simplifying that code.
 
 ## Low priority tasks
 - Re-factor overviewer.dat to use JSON instead of pickle.
