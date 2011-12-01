@@ -9,6 +9,7 @@ Listing ideas here that have been brought up and generally agreed with, but not 
 - Render tiles by doing a post-order traversal of the dirtytiles tree. This probably won't help speed much for the normal non-interrupted case, but if it has to check mtimes of every tile, this will ensure each tile only gets checked once, saving mtime calls. This is also a more useful traversal order since users can see more of the tree during a render. It also unifies the way render and inner tiles are rendered in the main rendering loop, simplifying that code.
 
 ## Low priority tasks
+- Add range options to render a given range of chunks instead of an entire map. This should be "easy" with the chunk scanning code: simply skip over chunks that are outside of the given range.
 - Re-factor overviewer.dat to use JSON instead of pickle.
 - Re-factor overviewerConfig.js to be not a template in web-assets but a generated file. Along with that, a configuration directive can specify or override values in the generated overviewerConfig.js
 - Move zoom level storage into the persistent storage (overviewer.dat), parsing it from overviewerConfig.js is somewhat silly.
