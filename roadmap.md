@@ -1,11 +1,9 @@
-=======
-Roadmap
-=======
+# Roadmap
+
 From some of the tasks in TODO, I have planned out the necessary changes and
 enumerated them here for my own organization.
 
-Quick-scan roadmap
-==================
+## Quick-scan roadmap
 
 1. Factor out overviewer.dat
 
@@ -47,8 +45,8 @@ Quick-scan roadmap
      os.walk-like routine in post-traversal order, and compare mtimes on disk
      of inner tiles against its 4 children and render as appropriate.
 
-Multi-world roadmap
-===================
+## Multi-world roadmap
+
 1. Do 1 and 2 above.
 
 2. Modify the configuration code to accept options in the format as shown by
@@ -71,6 +69,6 @@ Multi-world roadmap
    * I suggest a drop-down box for world selection and two "turn
      clockwise/counterclockwise" buttons to change orientation
 
-Other tasks
-===========
+## Other tasks
+
 * Implement "render-range" option from the mockup, to only render a specific portion of a world
