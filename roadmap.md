@@ -5,7 +5,7 @@ enumerated them here for my own organization.
 
 ## Quick-scan roadmap
 
-1. Factor out overviewer.dat
+1. Factor out overviewer.dat (#[555](https://github.com/overviewer/Minecraft-Overviewer/issues/555))
 
    * read in sign data and previous north direction from markers.js and
      overviewerConfig.js respectively
