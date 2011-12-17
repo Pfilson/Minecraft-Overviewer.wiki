@@ -25,3 +25,4 @@ Open for guest viewing (address in game: ssd.servehttp.com). Make sure to read /
 * [[http://mc.minecraftstuff.net]] : Runs ChatterCraft and [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/). Map size: 3.2 GB, world size 462M. 
 * [[http://creepandpeep.net/minecraft]] : Currently a small map (~50 MB) hosted on a VPS.  Day, night and cave maps are automatically updated every morning from the latest backup ftp'd down from the commercial hosted minecraft server.  Link to latest map download on the page.
 * [[http://maps.smoothoctopus.com]] : Small private server
+* [A small private server of 5 people](http://ks27342.kimsufi.com/minecraft-Atlantide/#/38/64/25/-3/lighting)
