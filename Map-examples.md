@@ -26,4 +26,4 @@ Open for guest viewing (address in game: ssd.servehttp.com). Make sure to read /
 * [[http://creepandpeep.net/minecraft]] : Currently a small map (~50 MB) hosted on a VPS.  Day, night and cave maps are automatically updated every morning from the latest backup ftp'd down from the commercial hosted minecraft server.  Link to latest map download on the page.
 * [[http://maps.smoothoctopus.com]] : Small private server
 * [A small private server of 5 people](http://ks27342.kimsufi.com/minecraft-Atlantide/#/38/64/25/-3/lighting)
-* [[http://www.zimdoorcraft.tk/map/]] : Generated using the Ubuntu Deb Version, additional custom code to fetch/update Player locations, remote click/jump to location links (for Warp and Players), and only allow it to show in a iFrame updated tri-hourly
+* [[http://www.zimdoorcraft.tk/map/]] : Generated using the Ubuntu Deb Version, additional custom code to fetch/update Player locations, remote click/jump to location links (for Warp and Players), and only allow it to show in a iFrame updated tri-hourly (player location/whose online every 5mins)
