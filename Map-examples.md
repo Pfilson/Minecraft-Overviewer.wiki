@@ -4,7 +4,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 [[http://overviewer.org/example/]] : regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
 
 ## User-contributed Maps (add your link here!)
-* [[http://maps.myminecraft.org/]] : Multiworlds with different sizes with smooth day/night mode. Updates every 5-6 hours
+* [[http://maps.myminecraft.org/]] : Multiworlds with different sizes with smooth day/night mode. Updates every 5-6 hours.
 * [[http://minecraft.writhem.com/]] : A little outdated: Real world render used for developer testing and development; Unlisted Semi-Private server; usually contains most plugins that are available in the [[Available Modifications]] wiki page.
 * [[http://map.meincraft.eu/]] : Very very huge map over 2 million chunks ~7GB. Renders every night at 4am.
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
