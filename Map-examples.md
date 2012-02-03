@@ -24,7 +24,7 @@ Open for guest viewing (address in game: ssd.servehttp.com). Make sure to read /
 * [[http://sucs.org/~tswsl1989/minecraft/]] : Private server. Requires around 2 hours for a full render (night, lighting and a couple of overlays using render mode options). World ~250MB, Output ~5.0GB. Updated every 4 hours.
 * [[http://mc.watters.ws/map/]] : Small private server map.
 * [[http://mc.minecraftstuff.net]] : Runs ChatterCraft and [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/). Map size: 3.2 GB, world size 462M. 
-* [[http://creepandpeep.net/minecraft]] : Currently a small map (~50 MB) hosted on a VPS.  Day, night and cave maps are automatically updated every morning from the latest backup ftp'd down from the commercial hosted minecraft server.  Link to latest map download on the page.
+* [[http://minecraft.creepandpeep.net]] : Currently a small map (~50 MB) hosted on a VPS.  Day, night and cave maps are automatically updated every morning from the latest backup ftp'd down from the commercial hosted minecraft server.  Link to latest map download on the page.
 * [[http://maps.smoothoctopus.com]] : Small private server
 * [A small private server of 5 people](http://ks27342.kimsufi.com/minecraft-Atlantide/#/38/64/25/-3/lighting)
 * [[http://www.zimdoorcraft.tk/map/]] : Generated using the Ubuntu Deb Version, additional custom code to fetch/update Player locations, remote click/jump to location links (for Warp and Players), and only allow it to show in a iFrame updated tri-hourly (player location/whose online every 5mins)
