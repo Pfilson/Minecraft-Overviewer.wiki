@@ -9,7 +9,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://map.meincraft.eu/]] : Very very huge map over 2 million chunks ~7GB. Renders every night at 4am.
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
 * [[Minecraft Addicts|http://www.minecraftaddicts.com/map/build/map.html]] : Map of the Build world on the 100 slot server.minecraftaddicts.com with several custom features.
-* [[TheDailyAutist|http://thedailyautist.com/map/]] : ~4.5K regions/~3M chunks (~13GB). Tiles use ~180GB for lighting + night rendermodes.
+* [[TheDailyAutist|http://thedailyautist.com/map/]] : ~4.5K regions/~3.0M chunks (~13GB). Tiles use ~180GB for lighting + night rendermodes.
 * [[http://minecraft.novylen.net/map]] : server map about 8GiB, Overviewer map 18GiB at the time of writing [Sep. 6 2011],  Incremental updates once daily takes about two hours.  --rbos
 * [[http://mortalpowers.com/minemapi/]] : Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
 * [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
