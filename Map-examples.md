@@ -10,14 +10,13 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
 * [[Minecraft Addicts|http://www.minecraftaddicts.com/map/build/map.html]] : Map of the Build world on the 100 slot server.minecraftaddicts.com with several custom features.
 * [[TheDailyAutist|http://thedailyautist.com/map/]] : ~4.5K regions/~3.0M chunks (~13GB). Tiles use ~180GB for lighting + night rendermodes.
-* [[http://minecraft.novylen.net/map]] : server map about 8GiB, Overviewer map 18GiB at the time of writing [Sep. 6 2011],  Incremental updates once daily takes about two hours.  --rbos
 * [[http://mortalpowers.com/minemapi/]] : Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
 * [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
 * [[http://www.saturnvalley.org/minemap]] : Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
 * [[http://files.fusselwurm.de/minecraft/map/]] : private world w/ ~5 players. map updated daily.
 * [[http://anbservers.net/minemap/minemap]] : White list Assault -N- Battery community server ~10 players, ~200000 chunks, updated once a week. 
 * [[http://minecraft404.net/map/]]: Public Australian Server, Setup for creative play. 10-20 Active users.
-* **[[http://ssd.servehttp.com/minecraft/maps/]]** : **19** person, **28500** tiles, biome tinting, web-to-game chat, Ad Sense enabled permission'd multi-world, north direction rotated to upper left. **Updated every 6 hours**.
+* [[http://ssd.servehttp.com/minecraft/maps/]] : **19** person, **28500** tiles, biome tinting, web-to-game chat, Ad Sense enabled permission'd multi-world, north direction rotated to upper left. **Updated every 6 hours**.
 Open for guest viewing (address in game: ssd.servehttp.com). Make sure to read /motd /rules /help /register for more information. **Attractions**: Sky-Rail, Pirate Ship, Castle, another being built, Status to Bender the Robot from Futurama, Sand Pyramid, Creeper Statue, and way more being built! Stats view able @ http://ssd.servehttp.com/minecraft/stats/. 
 * [[http://succexy.com/overviewer/]] : private server, ~10 active players, ~250MB world.
 * [[http://sixgun.org/map/community]] : Server of the Linux Outlaws community, world size around 250 MB with ca. 80 players - vanilla Overviewer, multiple rendermodes
@@ -27,6 +26,6 @@ Open for guest viewing (address in game: ssd.servehttp.com). Make sure to read /
 * [[http://mc.minecraftstuff.net]] : Runs ChatterCraft and [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/). Map size: 3.2 GB, world size 462M. 
 * [[http://minecraft.creepandpeep.net]] : Currently a small map (~50 MB) hosted on a VPS.  Day, night and cave maps are automatically updated every morning from the latest backup ftp'd down from the commercial hosted minecraft server.  Link to latest map download on the page.
 * [[http://maps.smoothoctopus.com]] : Small private server
-* [A small private server of 5 people](http://ks27342.kimsufi.com/minecraft-Atlantide/#/38/64/25/-3/lighting)
+* [[http://ks27342.kimsufi.com/minecraft-Atlantide/#/38/64/25/-3/lighting]] : A small private server of 5 people
 * [[http://www.zimdoorcraft.tk/map/]] : Generated using the Ubuntu Deb Version, additional custom code to fetch/update Player locations, remote click/jump to location links (for Warp and Players), and only allow it to show in a iFrame updated tri-hourly (player location/whose online every 5mins)
-* **[[http://map.9x60.com]]** : round 12kx12k map (mc: 2,2gb ov:12gb), smooth-lighting, i7 2600 with 4 threads, updated hourly (takes 5-10 minutes), pngcrush, shows playerskins, toggleable markergroups, wg2ovr, custom terrain.png - feel free to join ;)
+* [[http://map.9x60.com]] : round 12kx12k map (mc: 2,2gb ov:12gb), smooth-lighting, i7 2600 with 4 threads, updated hourly (takes 5-10 minutes), pngcrush, shows playerskins, toggleable markergroups, wg2ovr, custom terrain.png - feel free to join ;)
