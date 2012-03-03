@@ -2,7 +2,7 @@
 Minecraft Overviewer Wiki
 ===================
 
-Documentation site is up at http://docs.overviewer.org! -- WARNING, THE DOCUMENTS AT THIS SITE HOLD INCORRECT INFORMATION
+Documentation site is up at http://docs.overviewer.org! -- WARNING, THE DOCUMENTS AT THIS SITE HOLD INCORRECT INFORMATION, ESPECIALLY REGARDING THE CONFIG FILE
 
 Doc sources are available in the docs/ subdirectory of the repository.
 
