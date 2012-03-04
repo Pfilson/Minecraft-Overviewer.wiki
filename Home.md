@@ -2,7 +2,7 @@
 Minecraft Overviewer Wiki
 ===================
 
-Documentation site is up at http://docs.overviewer.org! -- For documentation on the Anvil branch, see http://docs.overviewer.org/en/anvil/index.html
+Documentation site is up at http://docs.overviewer.org!
 
 Doc sources are available in the docs/ subdirectory of the repository.
 
