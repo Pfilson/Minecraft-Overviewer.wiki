@@ -30,3 +30,4 @@ Open for guest viewing (address in game: ssd.servehttp.com). Make sure to read /
 * [[http://ks27342.kimsufi.com/minecraft-Atlantide/#/38/64/25/-3/lighting]] : A small private server of 5 people
 * [[http://www.zimdoorcraft.tk/map/]] : Generated using the Ubuntu Deb Version, additional custom code to fetch/update Player locations, remote click/jump to location links (for Warp and Players), and only allow it to show in a iFrame updated tri-hourly (player location/whose online every 5mins)
 * [[http://map.9x60.com]] : round 12kx12k map (mc: 2,2gb ov:12gb), smooth-lighting, i7 2600 with 4 threads, updated hourly (takes 5-10 minutes), pngcrush, shows playerskins, toggleable markergroups, wg2ovr, custom terrain.png - feel free to join ;)
+* [[http://www.fuyuri.com/map.php]] : Free roam map (MC: 1GB OV:),  Standard lighting. VPS with 4 threads, updated every 4 hours.
