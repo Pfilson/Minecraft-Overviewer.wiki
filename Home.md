@@ -4,7 +4,7 @@ Minecraft Overviewer Wiki
 
 Documentation site is up at http://docs.overviewer.org!
 
-Doc sources are available in the docs/ subdirectory of the repository.
+Doc sources are available in the docs/ subdirectory of the repository. Contribute to the docs by forking our repository and submitting a pull request.
 
 Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channels=overviewer]]!
 
