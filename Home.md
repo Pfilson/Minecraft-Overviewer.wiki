@@ -10,9 +10,9 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 
 [[Map Examples]] - Post links to your rendered maps here!
 
-[[Available Modifications]] - Addons, mods and scripts that can enhance the power of Overviewer's output.
+[[Services that use Overviewer]] - Run a service that uses Overviewer? Post a link in here! (For-profit included)
 
-[[Known Issues]] - Known Issues with Minecraft Overviewer
+[[Available Modifications]] - Addons, mods and scripts that can enhance the power of Overviewer's output.
 
 [[TODO List]] - Things that we have decided we want to do but haven't done yet
 
