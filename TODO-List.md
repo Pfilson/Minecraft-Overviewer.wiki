@@ -23,8 +23,6 @@ Things that we _do_ want to do, but haven't yet.
 ### brownan's todo list
 I'm going to do these items.
 
-* Better retry code on encountering a corrupt chunk, with soft failures. It should never crash!
-
 * Configurable logging and change default log output to stdout not stderr
 
 * Add the optimizeimg option to the docs!
