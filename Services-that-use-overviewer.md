@@ -1,3 +1,3 @@
 If you run some kind of hosting service that uses The Overviewer, feel free to post a link here. Free advertising for you, free endorsements for us!
 
-* who will be the first??
+* Nitrado.net uses the overviewer for rendering maps for over 10.000 Minecraft gameservers <br /> German: https://server.nitrado.net/deu/gameserver-mieten <br /> English: https://server.nitrado.net/eng/gameserver-mieten <br/> Spanish: https://server.nitrado.net/spa/gameserver-mieten
