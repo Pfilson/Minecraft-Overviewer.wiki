@@ -5,7 +5,7 @@ About Nitrado:<br />
 Nitrado.net offers a unique system for renting gameservers and voiceservers. There is no need to print and sign a contract. You just need to charge your account, order a server and start playing. Ordered servers will be online immediately and can be used right away.
 You don't have to wait until an employee has to verify your account. Because of the offered payment methods your account gets charged immediately.
 
-*MCMaps.cc uses the overviewer for rendering user uploaded maps<br/>
+* MCMaps.cc uses the overviewer for rendering user uploaded maps<br/>
 http://mcmaps.cc<br/>
 About MCMaps:<br/>
 MCMaps is a map sharing website that offers high detail rendering for uploaded maps and more. You are able to upload maps up to 1GB size and it is completely (ad) free.
