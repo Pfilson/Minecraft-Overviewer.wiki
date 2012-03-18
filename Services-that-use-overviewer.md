@@ -1,3 +1,6 @@
 If you run some kind of hosting service that uses The Overviewer, feel free to post a link here. Free advertising for you, free endorsements for us!
 
-* Nitrado.net uses the overviewer for rendering maps for over 10.000 Minecraft gameservers <br /> German: https://server.nitrado.net/deu/gameserver-mieten <br /> English: https://server.nitrado.net/eng/gameserver-mieten <br/> Spanish: https://server.nitrado.net/spa/gameserver-mieten
+* Nitrado.net uses the overviewer for rendering maps for over 10.000 Minecraft gameservers <br /> German: https://server.nitrado.net/deu/gameserver-mieten <br /> English: https://server.nitrado.net/eng/gameserver-mieten <br/> Spanish: https://server.nitrado.net/spa/gameserver-mieten<br />
+About Nitrado:<br />
+Nitrado.net offers a unique system for renting gameservers and voiceservers. There is no need to print and sign a contract. You just need to charge your account, order a server and start playing. Ordered servers will be online immediately and can be used right away.
+You don't have to wait until an employee has to verify your account. Because of the offered payment methods your account gets charged immediately.
