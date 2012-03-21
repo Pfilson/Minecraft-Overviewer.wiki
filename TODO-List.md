@@ -17,6 +17,10 @@ This is a list of ideas, things that we're not sure _should_ be done, and need m
 
 * Along with the above bullet, we've been mulling keeping some kind of additional metadata for tile -> chunk timestamp mappings, so that we can have more information on which tiles need updating in certain situations such as an interrupted render or parts of the map get deleted. We're thinking along the lines of an sqlite database. If there is nontrivial overhead this could be an optional feature, with the sqlite file named explicitly in the config file.
 
+* Generalize the optimizeimg option: make it e.g. a list of optimizations to apply to each tile, or even call an arbitrary function.
+
+  * Along with that, add an optimization routine to check for blank tiles and omit them from being written out.
+
 ## Todo List
 Things that we _do_ want to do, but haven't yet.
 
