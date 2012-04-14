@@ -10,3 +10,8 @@ http://mcmaps.cc<br/>
 About MCMaps:<br/>
 MCMaps is a map sharing website that offers high detail rendering for uploaded maps and more. You are able to upload maps up to 1GB size and it is completely (ad) free.
 The website itself is still in development and some features are still missing, but the main functionality - uploading maps, rating them and so on - is working fine.
+
+* **Minecraft World Map** uses overviewer for rendering user uploaded maps<br/>
+[[http://www.minecraftworldmap.com]]<br/>
+*About Minecraft World Map:*<br/>
+I was looking around for a quality world sharing website where I could check out other people's creations. I found a few out there but I wasn't really impressed. I felt like I was randomly downloading files hoping to find something good. Dissatisfied with what was out there, I decided to create my own website that not only solved the problem of sharing minecraft worlds, but also generated high quality maps of those worlds for previewing prior to downloading and to share with friends.
