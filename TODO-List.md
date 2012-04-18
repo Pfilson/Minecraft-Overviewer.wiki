@@ -17,6 +17,8 @@ This is a list of ideas, things that we're not sure _should_ be done, and need m
 
 * Along with the above bullet, we've been mulling keeping some kind of additional metadata for tile -> chunk timestamp mappings, so that we can have more information on which tiles need updating in certain situations such as an interrupted render or parts of the map get deleted. We're thinking along the lines of an sqlite database. If there is nontrivial overhead this could be an optional feature, with the sqlite file named explicitly in the config file.
 
+* In order to optimize the chunk->tile mapping in determining which tiles need updating, we could keep metadata on each chunk in easy/fast access. The problem is that chunks are so tall now that a single chunk update will trigger a large number of tiles to update. If we knew during chunk scan how tall a chunk really was (most chunks are filled mostly with air) then we could tighten the to-update tileset. During the rendering, the chunk height data would get updated. This means building in an area that was previously air *may* result in two renders for it to show up on the map. IMO an acceptable trade-off for this optimization.
+
 * Generalize the optimizeimg option: make it e.g. a list of optimizations to apply to each tile, or even call an arbitrary function.
 
   * Along with that, add an optimization routine to check for blank tiles and omit them from being written out.
