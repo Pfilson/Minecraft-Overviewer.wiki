@@ -1,15 +1,21 @@
 Listed below are modifications that advanced users may chose to impliment into the rendering of overviewer. These mods may include additional information overlays into the output, the style in which tiles are rendered, or additional actions that are performed by overviewer on each run. These typically require the administrator to have a little more knowledge of programming languages... as a note to developers of these mods, please feel free to update this list with links to your own scripts and mods.
 
+## Modifications for Overviewer 0.9+
+***
+![mapmarkers](http://i.imgur.com/k9SVF.jpg)
+
+**PlayerMarkers** [[https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers]] - A bukkit plugin and overviewer javascript file to show ingame player positions live on the rendered Overviewer map. Multiworld Compatable and supports either MapMarkers or PlayerMarkers bukkit plugins.
+
+**Player Avatars** [[https://github.com/ethzero/Minecraft-Overviewer-Addons/tree/master/Player-Avatar]] - PlayerMarkers originally used this php script, if you would like to host your own copy instead of relying on the centralized player avatars script hosted at overveiewer.org, then you'll need this script (or one like it).
+
+## Old, Incompatable, Or Unconfirmed Modifications 
+(may not work with Overviewer 0.9+)
+
 ***
 ![sundial](http://i.imgur.com/s38u8.jpg) 
 
 **Minecraft Sundial** [[https://github.com/sunkid/minecraft-sundial/]] - Will show your ingame server time as an overlay onto the Overviewer Map.
-***
-![mapmarkers](http://i.imgur.com/k9SVF.jpg)
 
-**PlayerMarkers** [[https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers]] - A bukkit plugin and overviewer javascript file to show ingame player positions live on the rendered Overviewer map. 
-
-**Player Avatars** [[https://github.com/ethzero/Minecraft-Overviewer-Addons/tree/master/Player-Avatar]] - PlayerMarkers actually uses this php script, if you would like to host your own copy instead of relying on the built in host that comes with PlayerMarkers, then use this script.
 ***
 ![WG2OvR](http://i.imgur.com/DLD8W.jpg)
 
