@@ -31,4 +31,7 @@ I'm going to do these items.
 
 * Configurable logging and change default log output to stdout not stderr
 
-* Add the optimizeimg option to the docs!
+
+### CounterPillow's todo list
+* Finish regions
+* Fix swamps?
