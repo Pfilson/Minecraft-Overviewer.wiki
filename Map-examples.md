@@ -37,4 +37,4 @@ Open for guest viewing (address in game: ssd.servehttp.com). Make sure to read /
 * [[JBcraft|http://www.jbondhus.com/map]]: A small private server with about 5 active players. Overviewer runs every night at 2 AM Central Standard Time. Takes about 30 minutes to update. (MC:300 MB) Smooth lightning, rendered on 2 cores with 2 GB of RAM.
 * [[Forever Defeat|http://adminecraft.foreverdefeat.com.mx]]: A small public server with about 7 active players. Takes about 15 minutes to update. Smooth lightning, rendered on 4 cores with 2 GB of RAM.
 * [[The Winthier|http://winthier.com/render/#/-40/64/283/-3/0/0]]: Huge 20.000 x 20.000 11.8 Million tiles 60gb file. Updates every 24 hour, 2+ hours render time, 4 Cores I7 2700 on SSD. 
-* [[Minecraft on Dragoth.net|http://dragoth.net/minecraft/]]: A small public server. About 30,000 tiles. Rendered on one core of a Core 2 Duo E8550; takes about 3 hours for a full render, 15 minutes for an update.
+* [[Minecraft on Dragoth.net|http://dragoth.net/minecraft/]]: A small public server. About 30,000 tiles. Rendered on one core of a Core 2 Duo E6550; takes about 3 hours for a full render, 15 minutes for an update.
