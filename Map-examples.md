@@ -20,7 +20,6 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[http://minecraft404.net/map/]]: Public Australian Server, Setup for creative play. 10-20 Active users.
 * [[http://ssd.servehttp.com/minecraft/maps/]] : **19** person, **28500** tiles, biome tinting, web-to-game chat, Ad Sense enabled permission'd multi-world, north direction rotated to upper left. **Updated every 6 hours**.
 Open for guest viewing (address in game: ssd.servehttp.com). Make sure to read /motd /rules /help /register for more information. **Attractions**: Sky-Rail, Pirate Ship, Castle, another being built, Status to Bender the Robot from Futurama, Sand Pyramid, Creeper Statue, and way more being built! Stats view able @ http://ssd.servehttp.com/minecraft/stats/. 
-* [[http://succexy.com/overviewer/]] : private server, ~10 active players, ~250MB world.
 * [[http://sixgun.org/map/community]] : Server of the Linux Outlaws community, world size around 250 MB with ca. 80 players - vanilla Overviewer, multiple rendermodes
 * [[http://minecraft.karui.fr/]] : private server, ~10 white-listed players, ~500MB world. Renders normal, night and cave every morning at 6am. PNGs are optimized using pngout and served with nginx. Full rendering takes less than an hour on AMD X6 with 8Gb RAM, but full PNG optimization takes more than 10 hours.
 * [[http://sucs.org/~tswsl1989/minecraft/]] : Private server. Requires around 2 hours for a full render (night, lighting and a couple of overlays using render mode options). World ~250MB, Output ~5.0GB. Updated every 4 hours.
