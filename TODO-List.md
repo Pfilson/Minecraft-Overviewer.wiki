@@ -26,6 +26,22 @@ This is a list of ideas, things that we're not sure _should_ be done, and need m
 ## Todo List
 Things that we _do_ want to do, but haven't yet.
 
+* [Double Wooden Doors render incorrectly](http://overviewer.org/example/#/-304/64/51/max/0/0) - Could be since the bit change on doors, need to double check in exmaple.
+
+* [EnderChests don't render at all](http://overviewer.org/example/#/-321/64/42/max/0/0)
+
+* [Paintings don't render](http://overviewer.org/example/#/-295/64/24/max/0/0)
+
+* [Emerald Block don't render](http://overviewer.org/example/#/-287/64/67/max/0/0)
+
+* [Emerald Ore don't render](http://overviewer.org/example/#/-284/64/67/max/0/0)
+
+* [Cocoa beans don't render](http://overviewer.org/example/#/-282/64/121/max/0/0)
+
+* [Tripwire Levers don't render](http://overviewer.org/example/#/-272/64/135/max/0/0)
+
+* [String don't render](http://overviewer.org/example/#/-274/64/137/max/0/0)
+
 ### brownan's todo list
 I'm going to do these items.
 
