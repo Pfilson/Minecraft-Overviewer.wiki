@@ -32,15 +32,15 @@ Things that we _do_ want to do, but haven't yet.
 
 * [Paintings don't render](http://overviewer.org/example/#/-295/64/24/max/0/0)
 
-* [Emerald Block don't render](http://overviewer.org/example/#/-287/64/67/max/0/0)
+* [Emerald Blocks don't render](http://overviewer.org/example/#/-287/64/67/max/0/0)
 
-* [Emerald Ore don't render](http://overviewer.org/example/#/-284/64/67/max/0/0)
+* [Emerald Ores don't render](http://overviewer.org/example/#/-284/64/67/max/0/0)
 
 * [Cocoa beans don't render](http://overviewer.org/example/#/-282/64/121/max/0/0)
 
 * [Tripwire Levers don't render](http://overviewer.org/example/#/-272/64/135/max/0/0)
 
-* [String don't render](http://overviewer.org/example/#/-274/64/137/max/0/0)
+* [Strings don't render](http://overviewer.org/example/#/-274/64/137/max/0/0)
 
 ### brownan's todo list
 I'm going to do these items.
@@ -50,4 +50,3 @@ I'm going to do these items.
 
 ### CounterPillow's todo list
 * Finish regions
-* Fix swamps?
