@@ -4,7 +4,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 [[http://overviewer.org/example/]] : regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
 
 ## User-contributed Maps (add your link here!)
-* [[DashNet.org|http://map.dashnet.org]] : Survival and creative maps on public server. Updates every 6 hours.
+* [[DashNet.org|http://maps.dashnet.org]] : Survival and creative maps on public server. Updates every 6 hours.
 * [[http://minecraft.writhem.com/]] : 1.2 vanilla server used for developer testing and development, currently running the anvil branch; Also shows Unlisted Semi-Private server; usually contains most plugins that are available in the [[Available Modifications]] wiki page for the latest overviewer branch.
 * [[http://maps.myminecraft.org/]] : Multiworlds with different sizes with smooth day/night mode. Updates every 5-6 hours.
 * [[http://map.minecraft.name]] : ~12GB Livemap - Rendertime: 3hours on 3 Cores
