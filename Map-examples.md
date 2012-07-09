@@ -35,4 +35,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[Forever Defeat|http://adminecraft.foreverdefeat.com.mx]]: A small public server with about 7 active players. Takes about 15 minutes to update. Smooth lightning, rendered on 4 cores with 2 GB of RAM.
 * [[The Winthier|http://winthier.com/render/#/-40/64/283/-3/0/0]]: Huge 20.000 x 20.000 11.8 Million tiles 60gb file. Updates every 24 hour, 2+ hours render time, 4 Cores I7 2700 on SSD. 
 * [[Minecraft on Dragoth.net|http://dragoth.net/minecraft/]]: A small public server. About 30,000 tiles. Rendered on one core of a Core 2 Duo E6550; takes about 3 hours for a full render, 15 minutes for an update.
-* [[LFT-Minecraft|http://slapapple.com/lft-minecraft-maps/index.html#/-116/64/-369/-2/0/0]]: Private world named after the LFT airport code where the server is located. Live since May 2011 with ~62 registered users running vanilla Minecraft.
+* [[LFT-Minecraft|http://slapapple.com/lft-minecraft-maps/index.html#/-81/64/-187/-5/0/4]]: Private world named after the LFT airport code where the server is located. Live since May 2011 with ~62 registered users running vanilla Minecraft.
