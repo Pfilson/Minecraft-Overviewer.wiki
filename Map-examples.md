@@ -16,7 +16,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[Langfordia|http://langfordia.org/maps/overview/]] : Midsize map on a private server.  ~17000 chunks, automated incremental updates every three hours take ~10 minutes.  [[c10t-generated flat maps|http://langfordia.org/maps]] are also publicly viewable.
 * [[http://www.saturnvalley.org/minemap]] : Growing world with ~5 players. Tourist attractions include the airship, the lighthouse, and several active water features.
 * [[http://mc.valkyr.com.au/map/]] : Creative, Survival and 'Starting/Noob' worlds in day and night modes.  The Survival map is ~350km2 using around 110gb of storage.  A full render takes ~30 hours.  Server is Australian based and using SSD's etc.
-* [[http://overviewer.withalan.com/]] : An automated World generating website with Overviewer examples of the made maps.  Links to download the worlds are also available if you find one you like.  There will be around 200 different maps here... older ones will get removed over time.  Currently based on Minecraft 1.3.
+* [[http://overviewer.withalan.com/]] : An automated World generating website with Overviewer examples of the made maps.  Links to download the worlds are also available if you find one you like.  There will be around 200 different maps here... from 720x720 to 4560x4560.  Older ones will get removed over time.  Currently based on Minecraft 1.3.1
 * [[http://files.fusselwurm.de/minecraft/map/]] : private world w/ ~5 players. map updated daily.
 * [[http://anbservers.net/minemap/minemap]] : White list Assault -N- Battery community server ~10 players, ~200000 chunks, updated once a week. 
 * [[http://minecraft404.net/map/]]: Public Australian Server, Setup for creative play. 10-20 Active users.
