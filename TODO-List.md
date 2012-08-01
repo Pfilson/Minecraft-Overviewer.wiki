@@ -28,6 +28,8 @@ Things that we _do_ want to do, but haven't yet.
 
 * [Double Wooden Doors render incorrectly](http://overviewer.org/example/#/-304/64/51/max/0/0) - Could be since the bit change on doors, need to double check in exmaple.
 
+* [Lighting issues with enderchests](http://overviewer.org/example/#/-304/64/51/max/0/0) - needs to be fixed in exmaple
+
 * [Paintings don't render](http://overviewer.org/example/#/-295/64/24/max/0/0)
 
 * [Half eaten cake doesn't show differently than full cake](http://overviewer.org/example/#/-304/64/67/max/0/0)
@@ -37,6 +39,8 @@ Things that we _do_ want to do, but haven't yet.
 * [Tripwire Levers don't render](http://overviewer.org/example/#/-272/64/135/max/0/0)
 
 * [Strings don't render](http://overviewer.org/example/#/-274/64/137/max/0/0)
+
+* Logs are not rendering placed directions... yet
 
 ### brownan's todo list
 I'm going to do these items.
