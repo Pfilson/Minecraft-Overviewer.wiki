@@ -28,15 +28,11 @@ Things that we _do_ want to do, but haven't yet.
 
 * [Double Wooden Doors render incorrectly](http://overviewer.org/example/#/-304/64/51/max/0/0) - Could be since the bit change on doors, need to double check in exmaple.
 
-* [EnderChests don't render at all](http://overviewer.org/example/#/-321/64/42/max/0/0)
-
 * [Paintings don't render](http://overviewer.org/example/#/-295/64/24/max/0/0)
 
-* [Emerald Blocks don't render](http://overviewer.org/example/#/-287/64/67/max/0/0)
+* [Half eaten cake doesn't show differently than full cake](http://overviewer.org/example/#/-304/64/67/max/0/0)
 
 * [Emerald Ores don't render](http://overviewer.org/example/#/-284/64/67/max/0/0)
-
-* [Cocoa beans don't render](http://overviewer.org/example/#/-282/64/121/max/0/0)
 
 * [Tripwire Levers don't render](http://overviewer.org/example/#/-272/64/135/max/0/0)
 
