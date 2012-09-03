@@ -4,6 +4,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 [[http://overviewer.org/example/]] : regenerated every night from the latest Overviewer code and on-demand at developer's request; always uses every rendermode, no mods, no changes, just vanilla Overviewer.
 
 ## User-contributed Maps (add your link here!)
+* [[www.worldofminecraft.de|http://map.minecraft.name]] : One of the oldest german creative server. This livemap has markers and a userlist.
 * [[Modeconkey.com|http://modeconkey.com/minecraft/gallery/maps]] : Survival world on 1.3 vanilla.  About 5-6 active people, 122MB world file, updated daily.
 * [[DashNet.org|http://maps.dashnet.org]] : Survival and creative maps on public server. Updates every 6 hours.
 * [[http://minecraft.writhem.com/]] : 1.2 vanilla server used for developer testing and development, currently running the anvil branch; Also shows Unlisted Semi-Private server; usually contains most plugins that are available in the [[Available Modifications]] wiki page for the latest overviewer branch.
