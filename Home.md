@@ -10,6 +10,8 @@ Join us on irc.freenode.net in [[#overviewer|http://webchat.freenode.net?channel
 
 [[Map Examples]] - Post links to your rendered maps here!
 
+[[Config Examples]] - Got a configuration file that is a bit more involved than normal?  Post a link here for others to learn from.
+
 [[Services that use Overviewer]] - Run a service that uses Overviewer? Post a link in here! (For-profit included)
 
 [[Available Modifications]] - Addons, mods and scripts that can enhance the power of Overviewer's output.
