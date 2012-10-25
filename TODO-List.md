@@ -26,21 +26,19 @@ This is a list of ideas, things that we're not sure _should_ be done, and need m
 ## Todo List
 Things that we _do_ want to do, but haven't yet.
 
-* [Double Wooden Doors render incorrectly](http://overviewer.org/example/#/-304/64/51/max/0/0) - Could be since the bit change on doors, need to double check in exmaple.
-
-* [Lighting issues with enderchests](http://overviewer.org/example/#/-304/64/51/max/0/0) - needs to be fixed in exmaple
-
 * [Paintings don't render](http://overviewer.org/example/#/-295/64/24/max/0/0)
-
-* [Half eaten cake doesn't show differently than full cake](http://overviewer.org/example/#/-304/64/67/max/0/0)
-
-* [Emerald Ores don't render](http://overviewer.org/example/#/-284/64/67/max/0/0)
 
 * [Tripwire Levers don't render](http://overviewer.org/example/#/-272/64/135/max/0/0)
 
 * [Strings don't render](http://overviewer.org/example/#/-274/64/137/max/0/0)
 
-* Logs are not rendering placed directions... yet
+* [Anvils don't render](http://overviewer.org/example/#/-301/64/37/max/0/0)
+
+* [Stairs render direction incorrectly](http://overviewer.org/example/#/-259/64/133/max/0/0)
+
+* [Cocoa Beans sometimes render incorrectly](http://overviewer.org/example/#/-283/64/122/max/0/0)
+
+* [Cobblestone Fences look lame](http://overviewer.org/example/#/-293/64/147/max/0/0) - may be the fault of the texture, nothing we can do.
 
 ### brownan's todo list
 I'm going to do these items.
