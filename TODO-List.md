@@ -40,6 +40,8 @@ Things that we _do_ want to do, but haven't yet.
 
 * [Cobblestone Fences look lame](http://overviewer.org/example/#/-293/64/147/max/0/0) - may be the fault of the texture, nothing we can do.
 
+* [Item Frames don't render](http://www.minecraftwiki.net/wiki/Item_Frame)
+
 ### brownan's todo list
 I'm going to do these items.
 
