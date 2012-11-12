@@ -9,7 +9,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 ## User-contributed Maps (add your link here!)
 * [[http://minecraft.writhem.com/]] : 1.4 vanilla public server. will render many maps; usually contains most plugins that are available in the [[Available Modifications]] wiki page for the latest overviewer branch.
 * [[www.worldofminecraft.de|http://map.minecraft.name]] : One of the oldest german creative server. This livemap has markers and a userlist.
-* [[Modeconkey.com|http://modeconkey.com/minecraft/gallery/maps]] : Survival world on vanilla.  About 10+ active people, 340MB world file, updated daily at 4 AM.
+* [[Modeconkey.com|http://modeconkey.com/minecraft/gallery/maps]] : Survival world on vanilla.  About 10+ active people, 1GB+ world file, updated daily at 4 AM.
 * [[DashNet.org|http://maps.dashnet.org]] : Survival and creative maps on public server. Updates every 6 hours.
 * [[http://maps.myminecraft.org/]] : Multiworlds with different sizes with smooth day/night mode. Updates every 5-6 hours.
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
