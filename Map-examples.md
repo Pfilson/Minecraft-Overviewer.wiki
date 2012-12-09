@@ -7,6 +7,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 [[http://overviewer.org/wow/]] : This was the World Of Warcraft project lead by RamsesA and the Cursecraft team. We host the wow map with a slightly customized version of Overviewer, but its roughly 26gigs in size and we had to make some changes to support the massive height variations in this map.
 
 ## User-contributed Maps (add your link here!)
+* [[http://map.crafter.fr/thgbm/#/-432/64/-8480/-6/0/0]] : a huge multi-purpose (creative, pvp) french server since january 2011.
 * [[http://minecraft.writhem.com/]] : 1.4 vanilla public server. will render many maps; usually contains most plugins that are available in the [[Available Modifications]] wiki page for the latest overviewer branch.
 * [[www.worldofminecraft.de|http://map.minecraft.name]] : One of the oldest german creative server. This livemap has markers and a userlist.
 * [[Modeconkey.com|http://modeconkey.com/minecraft/gallery/maps]] : Survival world on vanilla.  About 10+ active people, 1GB+ world file, updated daily at 4 AM.
