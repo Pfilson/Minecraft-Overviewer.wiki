@@ -14,6 +14,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[DashNet.org|http://maps.dashnet.org]] : Survival and creative maps on public server. Updates every 6 hours.
 * [[http://maps.myminecraft.org/]] : Multiworlds with different sizes with smooth day/night mode. Updates every 5-6 hours.
 * [[http://minecraftonline.com/map/]] : Awesome, huge map ~500,000 chunks, day and night mode with biomes and full lighting.  Continuous incremental updates on quad i5, world directory on ramdrive, tile output on twin SSD drives in RAID-1.  Map occupies ~20GB, cache around 200GB.
+* [[Petit Serveur FR|http://sd-25559.dedibox.fr/overmap/]] : Private survival server. ~7 players. Runs [WarpMarkers](http://dev.bukkit.org/server-mods/warpmarkers/) and [PlayerMarkers](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers). Map size: 11.8 GB, world size 805M. Updated every 3 hours.
 * [[Minecraft Addicts|http://www.minecraftaddicts.com/map/build/map.html]] : Map of the Build world on the 100 slot server.minecraftaddicts.com with several custom features.
 * [[TheDailyAutist|http://thedailyautist.com/map/]] : ~4.5K regions/~3.0M chunks (~13GB). Tiles use ~180GB for lighting + night rendermodes.
 * [[http://mortalpowers.com/minemapi/]] : Small 7 person server map. ~19000 chunks ~150MB output size.  Generated using nice -n19 python gmap.py ~/world/ /super/workspace/mortalpowers.com/minemap/
