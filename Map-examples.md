@@ -33,3 +33,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[The Winthier|http://winthier.com/render/#/-40/64/283/-3/0/0]]: Huge 20,000 x 20,000 11.8 Million tiles 60gb file. Updates every 24 hour, 2+ hours render time, 4 Cores I7 2700 on SSD. 
 * [[Minecraft on Dragoth.net|http://dragoth.net/minecraft/#map]]: A small public server. About 30,000 tiles. Rendered on one core of a Core 2 Duo E6550; takes about 3 hours for a full render, 15 minutes for an update.
 * [[LFT-Minecraft|http://slapapple.com/lft-minecraft-maps/index.html#/446/64/-409/-4/0/1]]: Private survival server. Live since May 2011 with 60+ registered users running on a vanilla Minecraft server.
+* [[minecraft.cgore.com|http://minecraft.cgore.com]]: Private survival map, <10 people, running vanilla Minecraft.
