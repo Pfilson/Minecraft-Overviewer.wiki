@@ -35,3 +35,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[Minecraft on Dragoth.net|http://dragoth.net/minecraft/#map]]: A small public server. About 30,000 tiles. Rendered on one core of a Core 2 Duo E6550; takes about 3 hours for a full render, 15 minutes for an update.
 * [[LFT-Minecraft|http://slapapple.com/lft-minecraft-maps/index.html#/446/64/-409/-4/0/1]]: Private survival server. Live since May 2011 with 60+ registered users running on a vanilla Minecraft server.
 * [[minecraft.cgore.com|http://minecraft.cgore.com]]: Private survival map, <10 people, running vanilla Minecraft.
+* [[http://marlon.ws/map/|http://www.marlon.ws/map/]]: Private Creative mode map on vanilla Minecraft server (max. 10 people on avg.). Updates via a Raspberry Pi running a cronjob.
