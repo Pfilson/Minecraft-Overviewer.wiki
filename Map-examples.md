@@ -38,3 +38,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[minecraft.cgore.com|http://minecraft.cgore.com]]: Private survival map, <10 people, running vanilla Minecraft.
 * [[http://marlon.ws/map/|http://www.marlon.ws/map/]]: Private Creative mode map on vanilla Minecraft server (max. 10 people on avg.). Updates via a Raspberry Pi running a cronjob.
 * [[http://mc.pwn.sk/map/]]: whitelist-only small server with ~7-8 players; running on a small vps (2cores, 1gb ram); full render ~25 mins, update ~6min
+* [[http://wynncraft.com/worldmap/|http://wynncraft.com/worldmap/]] Rendered map of a rpg based world
