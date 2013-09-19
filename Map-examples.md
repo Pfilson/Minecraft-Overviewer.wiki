@@ -7,6 +7,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 [[http://overviewer.org/wow/]] : This was the World Of Warcraft project lead by RamsesA and the Cursecraft team. We host the wow map with a slightly customized version of Overviewer, but its roughly 26gigs in size and we had to make some changes to support the massive height variations in this map.
 
 ## User-contributed Maps (add your link here!)
+* [[http://minecraft.ttys0.net/map]] : A small private vanilla server. Map is autoupdated every few hours.
 * [[http://minecraft.TimetoKill.net]] : A small Feed the Beast world using [PlayerMarkers](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers). Rendered on-demand.
 * [[http://craftlas.eu/index.php?pages/mapa/]] : A ~800MB map server with about 10GB of overviewer map.
 * [[http://www.MineZMap.com/|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more!
