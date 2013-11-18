@@ -26,4 +26,4 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 * [[LFT-Minecraft|http://slapapple.com/lft-minecraft-maps/index.html#/446/64/-409/-4/0/1]]: Private survival server. Live since May 2011 with 60+ registered users running on a vanilla Minecraft server.
 * [[minecraft.cgore.com|http://minecraft.cgore.com]]: Private survival map, <10 people, running vanilla Minecraft.
 * [[http://mc.pwn.sk/map/]]: whitelist-only small server with ~7-8 players; running on a small vps (2cores, 1gb ram); full render ~25 mins, update ~6min
-* [[http://ren.mcmaps.cc/221/#/1352/64/-1171/-7/0/0|Kingdom of Galekin]] Medieval Fantasy map by dancsa222
+* [[http://ren.mcmaps.cc/221/#/1352/64/-1171/-7/0/0]] Medieval Fantasy map by dancsa222
