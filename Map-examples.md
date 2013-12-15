@@ -8,7 +8,7 @@ Feel free to edit this page and put a link to your publicly available Minecraft 
 
 ## User-contributed Maps (add your link here!)
 * [[http://minecraft.ttys0.net/map]] : A small private vanilla server. Map is autoupdated every few hours. Shows player markers and signs.
-* [[http://minecraft.TimetoKill.net]] : A small Feed the Beast world using [PlayerMarkers](https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers). Rendered on-demand.
+(https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/PlayerMarkers). Rendered on-demand.
 * [[http://www.MineZMap.com/|http://minezmap.com/]] : A highly customized Overviewer-rendered map of the popular MineZ server.  Searchable location markers, loot chest locations, MineZ wiki integration, Rei's minimap waypoint list exporter, and more!
 * [[http://minecraft.writhem.com/]] : 1.4 vanilla public server. will render many maps, including an example chunk with many block types visible; usually contains most plugins that are available in the [[Available Modifications]] wiki page for the latest overviewer branch.
 * [[www.worldofminecraft.de|http://map.minecraft.name]] : One of the oldest german creative server. This livemap has markers and a userlist.
