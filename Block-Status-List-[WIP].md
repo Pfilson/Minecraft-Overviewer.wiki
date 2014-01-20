@@ -1,6 +1,6 @@
 Organization by - TBD 
 
-### ToDo
+# ToDo
 Molding
 Corners
 Tables
@@ -9,8 +9,9 @@ Detector Blocks
 Bellows
 Large/Multi-blocks (Windmills et all)
 Lightning Rod
+Hand Crank
 
-### Semi-Done
+# Semi-Done
 ## Grass halfslabs
 Currently aren't getting the biome_grass_texture overlay even though I'm doing it the same way as normal grass. Will require more digging/testing
 
@@ -29,12 +30,15 @@ Anvils
 Enchanting tables
 Hoppers - custom filters
 crucibles/Dragon.. things
+Anchor
+Saw
+Hand Crank
 
-### DONE!
+# DONE!
 
 ## Vanilla Block Modifications: --Done (AFAIK)
 
-# Stone and Ores - Stratified 
+### Stone and Ores - Stratified 
 Original Block IDs maintained, details in the meta:
 0: Top Strata - default texture
 1: Mid Strata - fcBlock{name}Strata_1
@@ -50,7 +54,23 @@ BlockIDs/ Status:
 73/74: Redstone - Done
 129: Emerald - Done
 
-# TNT AKA Powder Keg
+### TNT AKA Powder Keg
 Block ID: 45 - just new texture - Done
 
 ## BTW Blocks
+Blight
+Various Solid/Storage Blocks
+Siding -Mostly
+BUDdy
+Companion Cube
+Block Dispenser
+Hemp
+Turntable
+Non-Vanilla Slabs (Wool, dirt.. )
+Light Block
+Platform
+Pulley
+Gear box
+Axles
+Mill stone
+Screw Pump
