@@ -13,7 +13,7 @@ Blocks a built and added differently based on how detailed the block is:
     #FcBBQ aka Hibachi
     block(blockid=224, top_image="textures/blocks/fcBlockHibachi_top.png", side_image="textures/blocks/fcBlockHibachi_side.png")
 
-##Low Complexity Blocks
+###Low Complexity Blocks
    These are the blocks that have data values attached, sometimes referred to as damage values.  Most of the time this is due to rotation, but it is also used for blocks that share the same block ID. For these you have to define a function, I believe it is extending another class, but I don't know how python handles classes. in this you define your block ids, data values, transparency and other optional values first then define the function. The function handles selecting and or rotating the images that build the block based on the datavalue.  Often I have combined many blocks into one for these if the method for putting them together is the same (stratified ores and blocks that can face 4 vs 6 directions are a couple of those). 
    Examples of Low Complexity Blocks are storage blocks: block of dung, block of SFS, etc. and the pump:
 
@@ -62,7 +62,7 @@ Blocks a built and added differently based on how detailed the block is:
         img = self.build_block(top,side);
     return img;    
     
-#High Complexity Blocks
+###High Complexity Blocks
    I consider High Complexity blocks to be any that require some form of image cutting. These are similar to the low complexity blocks in having data values and are even more likely to have many block ids in one function as the block id usually only changes the texture where as the data value indicates the direction and is the same across multiple blocks (eg. siding).  These are started the same way as the Low Complexity Blocks  with function definitions but then you have to use crop to cut up the textures and then alpha_over to allow for transparency.  I'm not going to provide example code here as these block as several lines. Search for #BTW Micro-blocks, #fcWoolSlab or #BTW Axels in [textures.py](/Pfilson/Minecraft-Overviewer/blob/BTW/overviewer_core/textures.py)
 
-* Future Work: So far all work has focused on getting the blocks in.  Blocks like fences, glass pane type blocks (wicker), and anything that's bigger than a single block will probably take work in another file.  Vanilla Fences and glass panes have to have information somewhere else that adds connection data based on it's neighbour.  Windmills, water wheels and the like will require overlaying images over a much larger area than the system in textures.py is setup for (although I haven't tried).
+###Future Work: So far all work has focused on getting the blocks in.  Blocks like fences, glass pane type blocks (wicker), and anything that's bigger than a single block will probably take work in another file.  Vanilla Fences and glass panes have to have information somewhere else that adds connection data based on it's neighbour.  Windmills, water wheels and the like will require overlaying images over a much larger area than the system in textures.py is setup for (although I haven't tried).
