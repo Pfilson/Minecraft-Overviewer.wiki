@@ -3,15 +3,15 @@
 So far all changes to overviewer to make it work for BTW has been done in [overviewer_core/textures.py](/Pfilson/Minecraft-Overviewer/blob/BTW/overviewer_core/textures.py). This is where the blocks are built.  
 
 Blocks a built and added differently based on how detailed the block is:
--Basic Blocks
+* Basic Blocks
    Basic blocks are ones that don't need anything special done with the textures and don't have data values. For these you just call the block function, set the blockid, the top_image and optionally the side_image. If no side_image is set it uses the same texture all around.
    Examples are light blocks and the Hibatchi:
 
-    #fcLightBlockOn
-    block(blockid=223, top_image="textures/blocks/fcBlockLightBlock_lit.png")
+     #fcLightBlockOn
+     block(blockid=223, top_image="textures/blocks/fcBlockLightBlock_lit.png")
     
-    #FcBBQ aka Hibachi
-    block(blockid=224, top_image="textures/blocks/fcBlockHibachi_top.png", side_image="textures/blocks/fcBlockHibachi_side.png")
+      #FcBBQ aka Hibachi
+      block(blockid=224, top_image="textures/blocks/fcBlockHibachi_top.png", side_image="textures/blocks/fcBlockHibachi_side.png")
 
 * Low Complexity Blocks
    These are the blocks that have data values attached, sometimes referred to as damage values.  Most of the time this is due to rotation, but it is also used for blocks that share the same block ID. For these you have to define a function, I believe it is extending another class, but I don't know how python handles classes. in this you define your block ids, data values, transparency and other optional values first then define the function. The function handles selecting and or rotating the images that build the block based on the datavalue.  Often I have combined many blocks into one for these if the method for putting them together is the same (stratified ores and blocks that can face 4 vs 6 directions are a couple of those). 
